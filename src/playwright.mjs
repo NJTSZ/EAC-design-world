@@ -1,24 +1,18 @@
-import { createRequire } from 'node:module';
-
-const require = createRequire(import.meta.url);
-
-let validated = null;
-
 /**
  * Resolve Playwright's `chromium` with self-healing retry semantics.
  *
  * Why this exists: a top-level `import { chromium } from 'playwright'` makes a
- * transient failure permanent. Node caches a failed ESM evaluation for the whole
- * process lifetime, so if `node_modules/playwright` was mid-install (npm ci, plugin
- * update, antivirus lock) when the module was first evaluated, every later
- * render-template job re-throws the same TypeError until the service restarts —
- * the symptom users report as "playwright 未定义" / "still broken".
+ * transient failure permanent. Node caches a failed ESM module (and its
+ * dependents) for the whole process lifetime, so if `node_modules/playwright`
+ * was mid-install when the module was first evaluated, every later
+ * render-template job re-throws the same error until the service restarts.
  *
- * CommonJS `require()` behaves differently: Node drops a half-initialized module
- * from the cache when evaluation throws, so the next call retries from disk.
- * We therefore validate through both loaders and cache only a value that is
- * proven usable, which keeps one bad moment from poisoning the service.
+ * We therefore retry through `import.meta.resolve` with a cache-busting query,
+ * which makes Node evaluate a fresh module instance after the package is
+ * repaired on disk, and cache only a value that is proven usable.
  */
+let validated = null;
+
 export async function loadChromium() {
   if (validated) return validated;
   const failures = [];
@@ -33,12 +27,13 @@ export async function loadChromium() {
   }
 
   try {
-    const module = require('playwright');
-    const candidate = module?.chromium ?? module?.default?.chromium;
+    const resolved = import.meta.resolve('playwright');
+    const retry = await import(`${resolved}?eac-retry=${Date.now()}`);
+    const candidate = retry?.chromium ?? retry?.default?.chromium;
     if (typeof candidate?.launch === 'function') return (validated = candidate);
-    failures.push(`CommonJS 导入未提供 chromium.launch（${describe(module)}）`);
+    failures.push(`重试导入未提供 chromium.launch（${describe(retry)}）`);
   } catch (error) {
-    failures.push(`CommonJS 导入失败：${message(error)}`);
+    failures.push(`重试导入失败：${message(error)}`);
   }
 
   throw new Error([
@@ -51,7 +46,7 @@ export async function loadChromium() {
 }
 
 function resolvedPlaywrightPath() {
-  try { return require.resolve('playwright'); }
+  try { return import.meta.resolve('playwright'); }
   catch (error) { return `未解析到包（${message(error)}）`; }
 }
 
