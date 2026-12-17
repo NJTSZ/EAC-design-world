@@ -24,7 +24,7 @@ export const localTemplates = [
     id, name, category, subtitle, description,
     source: 'mg-styles-15',
     thumbnail: `/vendor/mg-styles-15/docs/readme/films/${id}.webp`,
-    preview: `/vendor/mg-styles-15/videos/${id}.mp4`,
+    // /vendor/mg-styles-15/videos/${id}.mp4 is not shipped (optional media pack); preview falls back to the demo HTML.
   })),
   {
     id: 'motion-promo-film', name: '产品动效宣传片', category: '产品演示',
@@ -47,20 +47,20 @@ export const localTemplates = [
 // A source id is rendered as a small uppercase credit; upstream library entries
 // must not all be labelled as the MG video pack.
 const sourceLabels = {
-  'mg-styles-15': 'MG STYLES',
-  'motion-promo-film': 'MOTION PROMO',
-  'motion-promo-film-v2': 'MOTION PROMO V2',
-  'local-skill': 'LOCAL SKILL',
-  'open-design': 'OPEN DESIGN',
-  'motion-web': 'MOTION WEB',
-  'onetake': 'ONETAKE',
-  'video-shotcraft': 'SHOTCRAFT',
+  'mg-styles-15': 'MG 动效',
+  'motion-promo-film': '动效宣传片',
+  'motion-promo-film-v2': '动效宣传片 II',
+  'local-skill': '本地技能',
+  'open-design': '开放设计',
+  'motion-web': '动效网页',
+  'onetake': '一镜创作',
+  'video-shotcraft': '镜头工坊',
 };
 const authorName = author => typeof author === 'string' ? author : author?.name || '';
 const entryPath = entry => typeof entry === 'string' ? entry : entry?.path || '';
 
 export function sourceLabel(source) {
-  if (!source) return 'CATALOG';
+  if (!source) return '目录';
   if (sourceLabels[source]) return sourceLabels[source];
   return String(source).replace(/[-_]+/g, ' ').toUpperCase().slice(0, 32);
 }
@@ -78,8 +78,8 @@ export function resolveTemplates(templates) {
       entry: entryPath(template.entry) || local?.entry,
       prompt: entryPath(template.prompt) || template.promptPath || '',
       homepage: template.homepage || template.sourceUrl || '',
-      thumbnail: template.thumbnail || local?.thumbnail,
-      preview: (typeof template.preview === 'string' ? template.preview : template.preview?.video) || local?.preview,
+      thumbnail: template.thumbnail || template.previewSource?.poster || local?.thumbnail,
+      preview: (typeof template.preview === 'string' ? template.preview : template.preview?.video) || (template.source === 'mg-styles-15' ? null : local?.preview),
       category: template.category || local?.category || '其他',
     };
   });

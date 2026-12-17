@@ -61,8 +61,18 @@ export function shotcraftTemplates({ root = ROOT } = {}) {
 }
 
 function templateView(item, resolvePath) {
+  // Chinese display name for the slug-named shotcraft recipes (from open-design-zh.json).
+  // The recipe id/slug stays untouched; only the user-facing title is localized.
+  let displayName = item.name;
+  if (!/[\u4e00-\u9fff]/.test(displayName || '')) {
+    try {
+      const zh = JSON.parse(readFileSync(new URL('./open-design-zh.json', import.meta.url), 'utf8'));
+      if (zh.shotcraftNames?.[item.slug || item.name]) displayName = zh.shotcraftNames[item.slug || item.name];
+    } catch { /* fall back to the original slug name */ }
+  }
   return {
     ...structuredClone(item),
+    name: displayName,
     // This import is Remotion source material. A preview MP4 is never a render entry.
     entry: null, renderable: false, available: false,
     sourceAvailable: Boolean(resolvePath(item.prompt))

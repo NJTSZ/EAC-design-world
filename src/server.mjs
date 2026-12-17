@@ -254,6 +254,36 @@ export async function startServer({ engine: suppliedEngine, port = Number(proces
         }
         return json(response, 404, { error: '接口不存在' });
       }
+      // MG-styles demo pages import their JS modules and fonts by root-absolute paths
+      // (/assets/..., /demos/..., /node_modules/...). Serve those legacy roots from the
+      // vendored MG package and from node_modules so opaque-origin (sandboxed) iframes can
+      // load module scripts, fonts and styles needed by the HTML source previews.
+      const mgAssetAliases = [
+        // Only the fonts root: /assets/ itself is the built web bundle and must never be shadowed.
+        ['/assets/fonts/', join(ROOT, 'vendor', 'mg-styles-15', 'assets', 'fonts')],
+        ['/assets/textures/', join(ROOT, 'vendor', 'mg-styles-15', 'assets', 'textures')],
+        ['/assets/hdri/', join(ROOT, 'vendor', 'mg-styles-15', 'assets', 'hdri')],
+        ['/demos/', join(ROOT, 'vendor', 'mg-styles-15', 'demos')],
+        ['/node_modules/', join(ROOT, 'node_modules')],
+      ];
+      if (mgAssetAliases.some(([prefix]) => url.pathname.startsWith(prefix))) {
+        const prefixEntry = mgAssetAliases.find(([prefix]) => url.pathname.startsWith(prefix));
+        const aliasBase = await realpath(prefixEntry[1]).catch(() => null);
+        const relativePath = decodeURIComponent(url.pathname.slice(prefixEntry[0].length));
+        if (aliasBase && relativePath && !relativePath.includes('\0')) {
+          const target = await realpath(resolve(aliasBase, relativePath)).catch(() => null);
+          if (target && inside(aliasBase, target)) {
+            // Sandboxed MG preview frames have an opaque origin and several demos read image
+            // pixels back (getImageData / WebGL texImage2D), which requires CORS on every
+            // asset type they fetch from the compatibility roots.
+            if (!['.html', '.htm'].includes(extname(target).toLowerCase())) {
+              response.setHeader('access-control-allow-origin', '*');
+            }
+            return await serveFile(request, response, target);
+          }
+        }
+        return json(response, 404, { error: '资源不存在' });
+      }
       if (url.pathname.startsWith('/vendor/')) {
         const vendor = await realpath(join(ROOT, 'vendor'));
         const path = await realpath(resolve(ROOT, `.${decodeURIComponent(url.pathname)}`));
@@ -266,10 +296,14 @@ export async function startServer({ engine: suppliedEngine, port = Number(proces
           const documentOrigin = host === 'localhost' ? origin.replace('127.0.0.1', 'localhost') : origin;
           const config = previewConfig(url.searchParams, documentOrigin);
           if (config) {
+            // MG fixture pages fetch their own cues.json / textures. Only those validated
+            // previews may connect back to the same loopback origin; other sandboxes stay
+            // on connect-src 'none'.
+            const mgPreview = inside(join(vendor, 'mg-styles-15'), path);
             const html = injectPreviewBridge(await readFile(path, 'utf8'), config);
             response.writeHead(200, {
               'content-type': mime[extension], 'content-length': Buffer.byteLength(html),
-              'content-security-policy': previewCsp('html', origin),
+              'content-security-policy': previewCsp('html', origin, "'none'", { allowLocalConnect: mgPreview }),
               'x-content-type-options': 'nosniff', 'cache-control': 'no-store',
             });
             response.end(request.method === 'HEAD' ? undefined : html);
@@ -279,6 +313,11 @@ export async function startServer({ engine: suppliedEngine, port = Number(proces
         const optionalMotion = ['motion-web', 'onetake', 'eac-motion'].some(name => inside(join(vendor, name), path));
         const untrusted = (openDesign || optionalMotion) && ['.html', '.htm', '.svg'].includes(extension);
         if (untrusted) return await serveUntrusted(request, response, path, extension === '.svg' ? 'svg' : 'html', origin);
+        // MG demo module scripts and style sheets are fetched by sandboxed preview iframes
+        // (opaque origin). Those requests need an explicit ACAO header, like fonts already get.
+        if (inside(join(vendor, 'mg-styles-15'), path) && ['.js', '.mjs', '.css', '.json', '.map'].includes(extname(path).toLowerCase())) {
+          response.setHeader('access-control-allow-origin', '*');
+        }
         return await serveFile(request, response, path);
       }
       if (vite) return vite.middlewares(request, response, () => { response.writeHead(404); response.end(); });

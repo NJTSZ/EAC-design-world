@@ -1,0 +1,105 @@
+/* EAC page-adaptive layout (active only with explicit host opt-in).
+   The host sends an online/offline flag on {type:'eac:adaptive'} for iframe pages,
+   so every rule below only applies while that flag is on, without reloading EAC. Standalone pages keep
+   their own adaptive layout. Only layout geometry changes: colours, content, tasks
+   and interaction flows stay EAC's own. */
+
+:root[data-eac-adaptive="on"] .main-content {
+  max-width: none;
+  padding-inline: clamp(18px, 2.4vw, 56px);
+  width: 100%;
+}
+:root[data-eac-adaptive="on"] .route-page > .dw-shell {
+  padding-inline: clamp(18px, 2.4vw, 56px);
+}
+:root[data-eac-adaptive="on"] .page-footer { padding-inline: 0; }
+
+/* ---------- template library (standalone and host modal iframe) ---------- */
+:root[data-eac-adaptive="on"] .picker-shell:not(.inline-bounded) {
+  max-width: none;
+  width: 100%;
+}
+:root[data-eac-adaptive="on"] .embedded-picker {
+  padding: clamp(16px, 1.5vw, 24px) clamp(16px, 1.9vw, 32px) 16px;
+}
+:root[data-eac-adaptive="on"] .picker-shell:not(.inline-bounded) .library-picker:not(.library-inline) .library-card-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, clamp(160px, 22vw, 240px)), 1fr));
+  gap: clamp(16px, 1.5vw, 24px) clamp(12px, 1.25vw, 18px);
+}
+:root[data-eac-adaptive="on"] .picker-shell:not(.inline-bounded) .library-is-motion .library-card-grid {
+  gap: clamp(18px, 1.5vw, 24px) clamp(12px, 1.25vw, 18px);
+}
+:root[data-eac-adaptive="on"] .picker-shell:not(.inline-bounded) .library-picker .library-motion-heading,
+:root[data-eac-adaptive="on"] .picker-shell:not(.inline-bounded) .library-picker-controls {
+  min-width: 0;
+}
+:root[data-eac-adaptive="on"] .picker-shell:not(.inline-bounded) .library-picker-controls { width: 100%; }
+
+/* Inline recommendations live on the composer's width. Four columns until the
+   available row can comfortably hold all eight recommendations at once. */
+:root[data-eac-adaptive="on"] .library-inline { container-type: inline-size; }
+:root[data-eac-adaptive="on"] .library-inline .library-card-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.2vw, 18px) clamp(10px, 1vw, 14px);
+}
+@container (min-width: 1240px) {
+  :root[data-eac-adaptive="on"] .library-inline .library-card-grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 14px 12px;
+  }
+}
+@media (max-width: 600px) {
+  :root[data-eac-adaptive="on"] .library-inline .library-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- workbench: overview ---------- */
+:root[data-eac-adaptive="on"] .studio-layout {
+  grid-template-columns: minmax(0, 1fr) clamp(264px, 18vw, 360px);
+  gap: clamp(18px, 1.6vw, 32px);
+}
+:root[data-eac-adaptive="on"] .preview-stage {
+  max-height: clamp(280px, calc(100dvh - 380px), 1080px);
+  margin-inline: auto;
+}
+:root[data-eac-adaptive="on"] .template-strip {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: clamp(12px, 1.3vw, 20px);
+}
+@media (max-width: 950px) {
+  :root[data-eac-adaptive="on"] .studio-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :root[data-eac-adaptive="on"] .preview-stage {
+    max-height: none;
+  }
+}
+
+/* ---------- workbench: settings, maintenance, audio ---------- */
+:root[data-eac-adaptive="on"] .settings-pane > .settings-form,
+:root[data-eac-adaptive="on"] .settings-pane > .settings-capabilities {
+  max-width: none;
+  width: 100%;
+}
+:root[data-eac-adaptive="on"] .mt-panel {
+  max-width: none;
+  width: 100%;
+}
+:root[data-eac-adaptive="on"] .mt-announcements {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: 12px;
+  align-items: start;
+}
+:root[data-eac-adaptive="on"] .audio-template-workspace {
+  max-width: min(100%, 1440px);
+}
+
+/* Keep the one-row navigation on compact desktops by dropping secondary chrome
+   before it has to wrap the primary workspace tabs onto a new row. */
+@media (min-width: 1400px) and (max-width: 1680px) {
+  :root[data-eac-adaptive="on"] .app-topnav .harness-label { display: none; }
+  :root[data-eac-adaptive="on"] .app-topnav { gap: 12px; }
+}
+

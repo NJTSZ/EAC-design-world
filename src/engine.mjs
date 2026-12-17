@@ -10,7 +10,7 @@ import { spawnSync } from 'node:child_process';
 import { Store } from './store.mjs';
 import { DesignStore } from './design-store.mjs';
 import { ROOT } from './paths.mjs';
-import { getTemplates, resolveTemplate, loadLibrary, libraryCatalogEntry, workflowRecipes } from './catalog.mjs';
+import { getTemplates, resolveTemplate, loadLibrary, libraryCatalogEntry, localizeDesignSystem, workflowRecipes } from './catalog.mjs';
 import { motionSkills, readMotionLibraryItem } from './motion-libraries.mjs';
 import { readShotcraftLibraryItem, resolveShotcraftPath, shotcraftLibraryInfo } from './shotcraft-library.mjs';
 import { productionInstructions } from './tools.mjs';
@@ -612,7 +612,7 @@ export async function createEngine({ dataDir, transcribeMedia: suppliedTranscrib
     const odTemplates = openDesignTemplates.map(libraryCatalogEntry);
     return {
       templates: [...getTemplates().map(item => ({ ...item, kind: 'motion' })), ...odTemplates],
-      designSystems, creationModes, skills: [...librarySkills, ...motionSkills()], prompts: libraryPrompts,
+      designSystems: designSystems.map(localizeDesignSystem), creationModes, skills: [...librarySkills, ...motionSkills()], prompts: libraryPrompts,
       atoms: libraryAtoms, scenarios: libraryScenarios, stats: libraryStats,
       provenance: libraryProvenance,
       sourceLibraries: { 'video-shotcraft': shotcraftLibraryInfo() },

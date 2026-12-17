@@ -1,0 +1,1245 @@
+{
+ "promptCopy": {
+  "3d-stone-staircase-evolution-infographic": {
+   "title": "3D 石阶演化信息图",
+   "summary": "将扁平的演化时间线转化为逼真的 3D 石阶信息图，配以精细的生物渲染和结构化的侧边面板。"
+  },
+  "anime-martial-arts-battle-illustration": {
+   "title": "动漫武术对战插画",
+   "summary": "生成一幅充满张力、极具冲击力的动漫插画，描绘两名女性角色在传统道场中交战，并带有元素能量特效。"
+  },
+  "e-commerce-live-stream-ui-mockup": {
+   "title": "电商直播 UI 样机",
+   "summary": "生成一个逼真的社交媒体直播界面，叠加在人像之上，包含可自定义的聊天消息、礼物弹窗以及商品购买卡片。"
+  },
+  "game-screenshot-anime-fighting-game-captain-ryuuga-vs-kaze-renshin": {
+   "title": "游戏截图 - 动漫格斗游戏：龙牙队长 vs 风连心",
+   "summary": "一张游戏内格斗游戏主视觉/战斗截图，风格类似 Street Fighter 6 或 Tekken 8 的开场原画。两名动漫风格的男性战士在一座极具戏剧张力的夜间中式寺庙庭院中央对峙——左侧是一名赤裸上身、头戴草帽的海盗，身披暖橙红色的火焰气场；右侧是一名身穿橙色道服、顶着尖刺发型的武术家，正凝聚一颗巨大的、噼啪作响的蓝色闪电能量球。配有完整的格斗游戏 HUD（双血条、回合计时器、带有命名格斗者和徽章的 P1/P2 人像面板、各方连击计数器和最大能量槽）。暖橙对冷蓝的分色调色契合该类型游戏宿敌对决的惯例。针对 gpt-image-2 在 16:9 下调优。"
+  },
+  "game-screenshot-three-kingdoms-guanyu-slaying-yanliang": {
+   "title": "游戏截图 - 三国 ARPG：关羽斩颜良",
+   "summary": "一张游戏内动作 RPG 截图，再现关羽骑赤兔马冲过暴雨战场、直取敌将颜良的三国经典场景。以 Black Myth: Wukong 的电影级写实风格、Unreal Engine 5 渲染，第三人称跟随镜头位于骑马英雄的后方偏左。完整的 Boss 战 HUD（人像、布满密集敌人光点的小地图、带终结技提示的技能快捷栏、敌将头顶悬浮的 Boss 血条）将该场景化为 3A 级 ARPG 战斗时刻。针对 gpt-image-2 在 16:9 下调优。"
+  },
+  "game-screenshot-three-kingdoms-lyubu-yuanmen-archery": {
+   "title": "游戏截图 - 三国 ARPG：吕布辕门射戟",
+   "summary": "一张游戏内动作 RPG 截图，再现吕布射落营门远处的方天画戟以平息一场大战的三国著名场景。以 Black Myth: Wukong 的电影级写实风格、Unreal Engine 5 Nanite/Lumen 渲染，第三人称过肩游戏镜头。完整的游戏内 HUD 叠层（血条 + 气力槽、小地图、技能快捷栏、带远处方天画戟距离读数的锁定目标标记）使其呈现为真实的次世代 ARPG 实拍画面，而非过场动画。针对 gpt-image-2 在 16:9 下调优。"
+  },
+  "game-screenshot-three-kingdoms-zhaoyun-cradle-escape": {
+   "title": "游戏截图 - 三国 ARPG：赵云长坂坡怀抱阿斗突围",
+   "summary": "一张游戏内动作 RPG 截图，再现赵云在长坂坡一臂怀抱幼主刘禅、一臂持枪杀出重围的三国传奇场景。以 Black Myth: Wukong 结合 Elden Ring 的电影级写实风格渲染，采用 Unreal Engine 5 全 Nanite、Lumen 光线追踪以及体积光。情感核心——一臂护着襁褓中的婴儿、一臂浴血厮杀——通过完整的 HUD 叠层得以强化，包括专为婴儿设置的护送（ESCORT）保护条、连击计数器，以及被掀飞敌人身上的空中伤害数字弹出。针对 gpt-image-2 在 16:9 下调优。"
+  },
+  "game-ui-ancient-china-open-world-mmo-hud": {
+   "title": "游戏 UI - 古代中国开放世界 MMO HUD",
+   "summary": "为一款 3A 级古代中国开放世界 MMO 生成游戏内 HUD 截图样机，采用 Black Myth: Wukong 的电影级写实风格。一位美丽的女剑客主角占据画面中央，置身于云雾缭绕的山间古祠场景，四周环绕着完整的 MMO HUD：左上角带 HP/MP/体力条和增益图标的角色人像、底部中央带中国书法技能图标的技能快捷栏、右上角带任务标记的小地图、右侧任务追踪面板、左下角滚动聊天窗口、悬浮的世界空间 NPC 名牌和任务感叹号。渲染为逼真的显示器截图，16:9，适用于路演 PPT、gamescom 风格主视觉，以及小红书/bilibili 游戏预告。"
+  },
+  "illustrated-city-food-map": {
+   "title": "手绘城市美食地图",
+   "summary": "生成一张手绘水彩风格的旅游地图，标注带编号的本地美食特色、地标和图例。"
+  },
+  "illustration-crayon-kid-drawing-rework": {
+   "title": "插画 - 蜡笔儿童画再创作",
+   "summary": "一个风格迁移提示词，可将任意参考图（产品图、截图、肖像、UI 原型）改造成仿佛由 10 岁孩子手绘的蜡笔插画。它会用明亮俏皮的蜡笔色替换原始配色、铺在干净的白纸上，并点缀童趣元素——城堡、糖果、星星、云朵、彩虹——以强化那种天真烂漫的绘本氛围。可作为 GPT-image-2 中的图生图编辑使用（需在提示词之外上传一张参考图）；非常适合网站截图、品牌主视觉、产品照片和肖像。"
+  },
+  "infographic-otaku-dance-choreography-breakdown-gokurakujodo-16-panels": {
+   "title": "信息图——宅舞编舞分解（极乐净土，16 格）",
+   "summary": "一张竖版 2:3 海报，由 16 个相连的方形格子排成 4×4 网格，构成日本著名宅舞歌曲《极楽浄土》（极乐净土）的完整编舞分解图。每格展示同一个可爱的半写实二次元偶像少女（粉色双马尾、水手领校园偶像制服）做出舞蹈中的一个标志性全身姿势，背景为粉彩色，底部有一条小小的日文字幕条，左上角有一个编号圆圈。明确设计为面向 AI 视频生成的姿势参考表——每个剪影都清晰明确，没有动态线或杂乱背景。针对 gpt-image-2 调校，比例 2:3。类别：信息图。"
+  },
+  "momotaro-explainer-slide-in-hybrid-style": {
+   "title": "混合风格的桃太郎讲解幻灯片",
+   "summary": "一个将 Irasutoya 插画那种简约温馨的美学与日本政府幻灯片特有的高信息密度相结合的提示词。"
+  },
+  "notion-team-dashboard-live-artifact": {
+   "title": "Notion 风格团队仪表盘（实时工件）",
+   "summary": "单屏 Notion 原生团队仪表盘原型——KPI 网格、7 天迷你折线图、动态信息流，以及关联数据库任务表。作为实时工件技能的视觉搭档；可与其配合用于可刷新/由连接器支撑的运行，或作为静态原型单独使用。"
+  },
+  "profile-avatar-anime-girl-to-cinematic-photo": {
+   "title": "头像 / Avatar——动漫少女转电影感写真",
+   "summary": "这个提示词可将角色参考插画转化为写实、暖色调的复古室内肖像，同时保留原始服装、姿势和猫。"
+  },
+  "profile-avatar-casual-fashion-grid-photoshoot": {
+   "title": "头像 / Avatar——休闲时尚九宫格写真",
+   "summary": "一个结构化 JSON 提示词，用于生成休闲时尚写真的 4 图拼贴，含详细的主体与光线参数。"
+  },
+  "profile-avatar-cinematic-south-asian-male-portrait-with-vultures": {
+   "title": "头像 / Avatar——电影感南亚男性肖像与秃鹫",
+   "summary": "一幅细腻的电影感肖像，刻画一位置身阴郁黑暗奇幻场景、被秃鹫与渡鸦环绕的南亚青年男子。"
+  },
+  "profile-avatar-cyberpunk-anime-portrait-with-neon-face-text": {
+   "title": "头像 / Avatar——赛博朋克动漫肖像与霓虹面部文字",
+   "summary": "一幅时尚的霓虹浸染动漫肖像，适用于海报、社交媒体艺术作品或未来感品牌视觉。"
+  },
+  "profile-avatar-elegant-fantasy-girl-in-violet-garden": {
+   "title": "头像 / Avatar——紫罗兰花园中的优雅奇幻少女",
+   "summary": "这个提示词可生成一幅精致的动漫风奇幻肖像，刻画一位拥有光泽造型秀发、华丽紫黑色服饰的优雅女子，置身繁花盛开的魔法花园，非常适合角色"
+  },
+  "profile-avatar-ethereal-blue-haired-fantasy-portrait": {
+   "title": "头像 / Avatar——空灵蓝发奇幻肖像",
+   "summary": "这个提示词可生成一幅柔和、晶莹的动漫风奇幻角色肖像，非常适合创作飘逸长发、梦幻春日氛围的优雅竖版主视觉或角色插画。"
+  },
+  "profile-avatar-glamorous-woman-in-black-portrait": {
+   "title": "头像 / Avatar——黑衣魅惑女子肖像",
+   "summary": "这个提示词可生成一幅照片级写实的奢华风肖像，刻画一位身着低胸黑色服饰的优雅女子，非常适合时尚大片或美妆影像。"
+  },
+  "profile-avatar-hyper-realistic-selfie-texture-prompts": {
+   "title": "头像 / Avatar——超写实自拍质感提示词",
+   "summary": "用于生成写实皮肤质感与真实手机自拍构图的细致提示词片段，聚焦可见毛孔与自然光线。"
+  },
+  "profile-avatar-lavender-fantasy-mage-portrait": {
+   "title": "头像 / Avatar——薰衣草奇幻法师肖像",
+   "summary": "这个提示词可生成一幅精致的动漫风奇幻肖像，刻画一位拥有光泽金发、紫色花朵与华丽水晶服饰的优雅法师公主，非常适合角色艺术或魔法插画"
+  },
+  "profile-avatar-monochrome-studio-portrait": {
+   "title": "头像 / Avatar——单色影棚肖像",
+   "summary": "一个高端商业摄影提示词，用于打造一幅具有独特分割背景与戏剧性影棚光线的单色肖像。"
+  },
+  "profile-avatar-old-photo-restoration-to-dslr-portrait": {
+   "title": "头像 / Avatar——老照片修复转单反肖像",
+   "summary": "这个提示词可将一张破损的复古四人全家福修复为干净、上色、高分辨率的写实肖像，用于照片修复与增强。"
+  },
+  "profile-avatar-poetic-woman-in-garden-portrait": {
+   "title": "头像 / Avatar——花园中的诗意女子肖像",
+   "summary": "这个提示词可生成一幅写实的大片风肖像，刻画一位置身阳光花园中、文艺气质的年轻女子，非常适合生活方式摄影、文学品牌或优雅角色影像。"
+  },
+  "profile-avatar-professional-identity-portrait-wallpaper": {
+   "title": "头像 / Avatar——职业形象肖像壁纸",
+   "summary": "生成一张高分辨率的高端壁纸，以身着职业装的人物为主体，搭配与职业相关的活动与文字排版。"
+  },
+  "profile-avatar-realistically-imperfect-ai-selfie": {
+   "title": "头像 / Avatar——写实不完美的 AI 自拍",
+   "summary": "一个搭配 GPT Image 2 使用的创意提示词，用于生成一张看起来像意外拍下、低画质手机随手拍的「失败」自拍。"
+  },
+  "profile-avatar-signed-marker-portrait-on-shikishi": {
+   "title": "头像 / Avatar——色纸上的签名马克笔肖像",
+   "summary": "这个提示词可在方形色纸（shikishi）上生成一幅生动的签名马克笔风格肖像，适用于同人签名、纪念插画帖以及个性化的感谢视觉。"
+  },
+  "profile-avatar-snow-rabbit-empress-portrait": {
+   "title": "头像 / Avatar——雪兔女皇肖像",
+   "summary": "一个写实奇幻肖像提示词，用于生成一位身着华丽冬季汉服、以兔为主题的端庄女子，站立于雪山寺庙场景之中。"
+  },
+  "profile-avatar-snow-rabbit-mask-hanfu-portrait": {
+   "title": "头像 / Avatar——雪兔面具汉服肖像",
+   "summary": "该提示词生成一幅电影感的冬季奇幻肖像，画中是一位身着兔主题白色汉服的蒙面女子，非常适合优雅的角色艺术与富有氛围感的 AI 展示图像。"
+  },
+  "profile-avatar-snowy-rabbit-hanfu-portrait": {
+   "title": "头像 / Avatar - 雪兔汉服肖像",
+   "summary": "该提示词生成一幅超精细的奇幻美人肖像，画中是一位身着刺绣汉服的兔耳女子，非常适合优雅的角色艺术、服装设计或电影感 AI 肖像展示。"
+  },
+  "profile-avatar-snowy-rabbit-spirit-portrait": {
+   "title": "头像 / Avatar - 雪兔精灵肖像",
+   "summary": "该提示词生成一幅宁静的奇幻肖像，画中是一位身处冬日、不露真容的兔耳女子，非常适合富有氛围感的角色艺术与风格化头像插画。"
+  },
+  "profile-avatar-song-dynasty-hanfu-portrait": {
+   "title": "头像 / Avatar - 宋代汉服肖像",
+   "summary": "一条经过优化的提示词，用于生成古典庭院中身着宋代传统汉服美人的精细写实肖像。"
+  },
+  "social-media-post-anime-pokemon-shop-outfit-teaser-poster": {
+   "title": "社交媒体帖子 - 动漫宝可梦商店穿搭预告海报",
+   "summary": "该提示词生成一张柔和马卡龙色的动漫时尚发布海报，画中是一位身穿蓝色连衣裙、面部模糊的女孩置身于宝可梦商店内，非常适合穿搭揭晓预告与角色宣传视觉。"
+  },
+  "social-media-post-cinematic-elevator-scene": {
+   "title": "社交媒体帖子 - 电影感电梯场景",
+   "summary": "一条用于生成情绪化电影感场景的提示词，画中一位女子置身金属质感电梯内，配以写实的光照与反射。"
+  },
+  "social-media-post-confused-elf-girl-at-pastel-desk": {
+   "title": "社交媒体帖子 - 马卡龙色书桌前困惑的精灵女孩",
+   "summary": "该提示词生成一幅柔和马卡龙色的动漫插画，画中一位精灵女孩在温馨可爱的工位前敲打电脑，非常适合社交帖子、壁纸或主播主题艺术。"
+  },
+  "social-media-post-editorial-fashion-photography": {
+   "title": "社交媒体帖子 - 时尚大片摄影",
+   "summary": "一条情绪化、聚焦时尚的提示词，用于生成配有柔和光照与暖色调的极简主义影棚场景。"
+  },
+  "social-media-post-fashion-editorial-collage": {
+   "title": "社交媒体帖子 - 时尚大片拼贴",
+   "summary": "一条高度精细的 2x2 照片拼贴提示词，用于时尚大片拍摄，注重一致的造型、特定的光照以及来自参考照片的面部特征。"
+  },
+  "social-media-post-psg-transfer-announcement-poster": {
+   "title": "社交媒体帖子 - PSG 转会官宣海报",
+   "summary": "一张大胆、专业的足球签约海报，用于在社交媒体或体育宣传图上官宣球员转会至巴黎圣日耳曼。"
+  },
+  "social-media-post-sensational-girl-dance-storyboard-8-shots": {
+   "title": "社交媒体帖子 - 惊艳女孩舞蹈分镜（8 个镜头）",
+   "summary": "一套完整的 8 镜头分镜提示词，用于生成一位时尚角色逐帧连贯的舞蹈序列。包含共享的全局风格词条、可复用的负面提示词，以及八个分镜提示词（开场姿势、胯部律动、身体波浪、节拍落点扭腰、侧胯摆动、甩发、力量站姿、收尾姿势）。针对 GPT-Image-2 级别模型调校：词汇简洁、无敏感措辞，各镜头间构图与光照语言保持一致，使各帧如同一段连续编舞。"
+  },
+  "social-media-post-showa-day-retro-culture-magazine-cover": {
+   "title": "社交媒体帖子 - 昭和日复古文化杂志封面",
+   "summary": "一个温暖的社论风格日本节日专题页面，融合动漫角色艺术、怀旧的昭和时代街景与杂志式信息排版，适用于季节性文化宣传。"
+  },
+  "social-media-post-social-media-fashion-outfit-generation": {
+   "title": "社交媒体帖子 - 社交媒体时尚穿搭生成",
+   "summary": "一条提示词，用于基于角色档案生成一周的时尚博主风格穿搭推荐，并附有单品标签与价格。"
+  },
+  "social-media-post-travel-snapshot-collage-prompt": {
+   "title": "社交媒体帖子 - 旅行快照拼贴提示词",
+   "summary": "一条精细的提示词，用于创作一组怀旧的 12 格手机风格旅行照片拼贴，呈现一段独自旅行。"
+  },
+  "social-media-post-vintage-sign-painter-sketch": {
+   "title": "社交媒体帖子 - 复古手绘招牌素描",
+   "summary": "生成一幅纸上手绘马克笔素描，带有石墨线条与墨水晕染等写实细节，非常适合复古字体风格。"
+  },
+  "vr-headset-exploded-view-poster": {
+   "title": "VR 头显爆炸图海报",
+   "summary": "生成一张高科技感的 VR 头显爆炸图，带有详细的部件标注与宣传文案。"
+  },
+  "3d-animated-boy-building-lego": {
+   "title": "3D 动画男孩搭乐高",
+   "summary": "一条 3D 动画风格的多镜头视频提示词，描绘一个男孩在房间里专注地拼装乐高积木，并带有延时摄影效果。"
+  },
+  "a-decade-of-refinement-glow-up": {
+   "title": "十年蜕变焕新",
+   "summary": "一条用于 Seedance 2.0 的蜕变提示词，展现一位男子从 2016 年的休闲场景过渡到 2026 年迪拜奢华生活，同时保持角色一致性。"
+  },
+  "ancient-guardian-dragon-rescue": {
+   "title": "远古守护龙救援",
+   "summary": "一条精细的多镜头电影感提示词，讲述一个雨中村庄的女孩被一条现身巨龙拯救的故事，注重视觉特效与氛围音效。"
+  },
+  "ancient-indian-kingdom-fpv-video": {
+   "title": "古印度王国 FPV 视频",
+   "summary": "一条节奏明快的 FPV 无人机风格电影感提示词，描绘一座拥有神庙与丛林的神秘印度王国。"
+  },
+  "animation-transfer-and-camera-tracking-prompt": {
+   "title": "动画迁移与运镜追踪提示词",
+   "summary": "一段面向 Seedance 2.0 的技术提示词，在保持固定镜头跟踪的同时，为角色应用特定的动作参考。"
+  },
+  "beat-synced-outfit-transformation-dance": {
+   "title": "卡点节奏换装舞蹈",
+   "summary": "一段面向 Seedance 2.0 的提示词，让角色按照分解帧编排舞蹈，并完成与节拍同步的换装。"
+  },
+  "character-intro-motion-graphics-sequence": {
+   "title": "角色登场动态图形序列",
+   "summary": "一段复杂的多阶段动态图形提示词，用于通过特定的 UI 叠加层和转场效果介绍一支角色团队，专为 Seedance 2.0 模型设计。"
+  },
+  "cinematic-birthday-celebration-sequence": {
+   "title": "电影级生日庆祝序列",
+   "summary": "一段高度详尽的多镜头视频提示词，用于呈现生日序列，重点在于角色一致性与情感叙事。"
+  },
+  "cinematic-dragon-interaction-flight": {
+   "title": "电影级巨龙互动与飞行",
+   "summary": "一段详尽的分镜风格提示词，用于制作一段视频：女子与巨龙的情感互动，随后是一段电影级的飞行序列。"
+  },
+  "cinematic-east-asian-woman-hand-dance": {
+   "title": "电影级东亚女性手部舞蹈",
+   "summary": "一段高度详尽的多镜头电影级视频提示词，用于呈现风格化的手部舞蹈，包含带时间码的镜头运动与角色动作指令。"
+  },
+  "cinematic-emotional-face-close-up": {
+   "title": "电影级情绪面部特写",
+   "summary": "一段面向 Seedance 2.0 的高度详尽技术提示词，重点呈现逼真的皮肤质感以及一系列复杂的情绪面部过渡。"
+  },
+  "cinematic-marine-biologist-exploration": {
+   "title": "电影级海洋生物学家探索",
+   "summary": "一段详尽的电影级视频提示词，用于呈现水下场景：一位海洋生物学家在珊瑚礁中发现一艘古代沉船。"
+  },
+  "cinematic-music-podcast-and-guitar-technique": {
+   "title": "电影级音乐播客与吉他技巧",
+   "summary": "一段进阶的电影级提示词，用于生成 4K 音乐播客视频，重点聚焦吉他技巧、掐拨泛音以及录音棚美学。"
+  },
+  "cinematic-route-navigation-guide": {
+   "title": "电影级路线导航指引",
+   "summary": "一段结构化的多场景提示词，专为 Seedance 设计，用于制作连贯的步行导航视频，包含一个反复出现的导游角色以及真实场景之间的流畅转场。"
+  },
+  "cinematic-street-racing-sequence-for-seedance-2": {
+   "title": "面向 Seedance 2 的电影级街头赛车序列",
+   "summary": "一段详尽的多镜头提示词，专为 Seedance 2 设计，用于生成夜间电影级街头赛车序列，重点呈现车手的高度专注、动态的镜头运镜以及爆发式加速，结构化"
+  },
+  "cinematic-vampire-alley-fight-sequence": {
+   "title": "电影级吸血鬼巷战序列",
+   "summary": "一段全面的动作提示词，用于一段短片场景：在霓虹灯光的小巷中展开动态镜头运动与高速格斗。"
+  },
+  "crimson-horizon-sci-fi-cinematic-sequence": {
+   "title": "《赤色地平线》科幻电影级序列",
+   "summary": "一段全面的 9 镜头电影级视频序列，用于一部名为《赤色地平线》的科幻影片，从火箭发射到火星上诡异的外星人遭遇，细节一应俱全。"
+  },
+  "cyberpunk-game-trailer-script": {
+   "title": "赛博朋克游戏预告脚本",
+   "summary": "一段详尽的视频生成提示词，用于制作赛博朋克游戏预告，细致呈现角色设计、UI 动画，以及从白色虚空到贫民窟的环境转场。"
+  },
+  "forbidden-city-cat-satire": {
+   "title": "故宫猫咪讽刺剧",
+   "summary": "一段面向 Seedance 2.0 的复杂黑色喜剧提示词，在讽刺性的清朝背景下，呈现一只橘猫官员和一位鬣狗皇帝。"
+  },
+  "hollywood-haute-couture-fantasy-video-prompt": {
+   "title": "好莱坞高定奇幻视频提示词",
+   "summary": "一段详尽的多场景视频生成提示词，面向 Seedance 2.0，用于制作一部好莱坞高定奇幻影片。该提示词指定了风格、分辨率（8K）、渲染引擎（Unreal Engin"
+  },
+  "hunched-character-animation": {
+   "title": "驼背角色动画",
+   "summary": "指导 Seedance 2 为特定角色参考制作原地行走动画的指令。"
+  },
+  "hyperframes-html-in-canvas-iphone-device": {
+   "title": "HyperFrames HTML-in-Canvas：3D iPhone + MacBook 产品演示",
+   "summary": "一段 15 秒的产品演示：真实的 GLTF iPhone 15 Pro Max 与 MacBook Pro 漂浮在简洁的舞台上，屏幕通过 drawElementImage 实时渲染真实的应用 UI。配以变形玻璃镜头光晕 + 360° 旋转台。基于 vfx-iphone-device 目录区块构建。"
+  },
+  "hyperframes-html-in-canvas-text-cursor": {
+   "title": "HyperFrames HTML-in-Canvas：电影级文字光标揭示",
+   "summary": "一段 8 秒的戏剧化文字揭示效果，包含光标辉光、色散阴影射线，以及黑色舞台上的定向打光。真实 DOM 排版之上叠加实时着色器后期处理。基于 vfx-text-cursor 目录区块构建。"
+  },
+  "hyperframes-html-in-canvas-shatter": {
+   "title": "HyperFrames HTML-in-Canvas：玻璃碎裂收尾",
+   "summary": "一段 12 秒的 HTML 碎裂收尾效果——真实的产品页面或定价卡片停留片刻，随后炸裂成折射的玻璃碎片，伴有景深虚化与色散效果。基于 vfx-shatter 目录区块构建。适合作为较长合成作品之后的尾卡。"
+  },
+  "hyperframes-html-in-canvas-liquid-background": {
+   "title": "HyperFrames HTML-in-Canvas：流体背景主视觉",
+   "summary": "一段 12 秒的主视觉：HTML 内容漂浮在有机液态表面之上——顶点位移的细分平面、实时波浪动态，捕获的 DOM 清晰可读地浮于其上。基于 vfx-liquid-background 目录区块构建。"
+  },
+  "hyperframes-html-in-canvas-liquid-glass": {
+   "title": "HyperFrames HTML-in-Canvas：液态玻璃落地页揭幕",
+   "summary": "一段 20 秒的 voronoi 液态玻璃效果，揭幕真实的产品落地页——通过 drawElementImage 实时捕获 DOM，碎裂成折射的玻璃单元，随后定格为干净的主视觉镜头。基于 vfx-liquid-glass 目录区块构建。"
+  },
+  "hyperframes-html-in-canvas-magnetic": {
+   "title": "HyperFrames HTML-in-Canvas：磁场可视化",
+   "summary": "一段 15 秒的磁场粒子可视化，响应实时 DOM 热力图或图表——粒子描绘出绕捕获 HTML 弯曲的磁力线，非常适合机器学习/数据类产品。基于 vfx-magnetic 目录区块构建。"
+  },
+  "hyperframes-html-in-canvas-portal-reveal": {
+   "title": "HyperFrames HTML-in-Canvas：传送门揭幕仪表盘",
+   "summary": "一段 10 秒的维度传送门开启，通向实时数据仪表盘——实时捕获 DOM、体积光溢出、传送门边缘粒子。基于 vfx-portal 目录区块构建。专为主题演讲风格的数据主视觉镜头设计。"
+  },
+  "hyperframes-money-counter-hype": {
+   "title": "HyperFrames：$0 → $10K 金钱计数器爆点（9:16）",
+   "summary": "一段 6 秒的竖屏 1080×1920 HyperFrames 爆点短片——Apple 风格的 $0 → $10,000 计数器，配绿色闪光、金钱迸发粒子、现金堆图标和点睛标题。基于 HyperFrames `apple-money-count` 目录区块构建。"
+  },
+  "hyperframes-app-showcase-three-phones": {
+   "title": "HyperFrames：12 秒应用展示——三部漂浮手机",
+   "summary": "一段 12 秒的 16:9 应用展示构图——三块漂浮的 iPhone 屏幕悬浮于 3D 空间，依次旋转以展现不同功能，配节拍同步的标签标注，结尾品牌标识锁定。直接基于 HyperFrames `app-showcase` 目录区块构建。"
+  },
+  "hyperframes-brand-sizzle-reel": {
+   "title": "HyperFrames：30 秒品牌精彩集锦片",
+   "summary": "一段 30 秒的 16:9 HyperFrames 精彩集锦片——快速剪辑、节拍同步的动态排版、展示词上的音频反应式缩放、五个场景间的着色器转场、结尾卡片配品牌标识光晕。仿照学生套件中的 aisoc-hype 原型。"
+  },
+  "hyperframes-saas-product-promo-30s": {
+   "title": "HyperFrames：30 秒 SaaS 产品宣传片（Linear 风格）",
+   "summary": "一段 30 秒的 HyperFrames 构图，仿照 Linear/ClickUp 风格的产品影片——UI 3D 揭幕、节拍同步的动态排版、动态 UI 截图、结尾卡片配品牌标识收尾。由 HF 目录区块（ui-3d-reveal、app-showcase、logo-outro）加场景间着色器转场构建而成。"
+  },
+  "hyperframes-logo-outro-cinematic": {
+   "title": "HyperFrames：4 秒电影级品牌标识收尾",
+   "summary": "一段 4 秒的 16:9 品牌标识收尾——逐块拼合的文字标识配光晕、扫过最终锁定画面的微光、柔和颗粒叠层、单行 CTA。基于 HyperFrames `logo-outro`、`shimmer-sweep` 和 `grain-overlay` 区块构建。"
+  },
+  "hyperframes-product-reveal-minimal": {
+   "title": "HyperFrames：5 秒极简产品揭幕",
+   "summary": "一段 5 秒的 HyperFrames 构图，用于高端产品揭幕——暗色画布、单一暖色点缀、缓慢推进的标题卡、动态点睛文案、克制的运动。Agent 通过 puppeteer 从 HTML+GSAP 渲染 MP4，无需库存素材。"
+  },
+  "hyperframes-social-overlay-stack": {
+   "title": "HyperFrames：9:16 社交叠层组合（X · Reddit · Spotify · Instagram）",
+   "summary": "一段 15 秒的竖屏 1080×1920 HyperFrames 构图，将四张动态社交卡片叠加在面部摄像循环之上——一条 X 帖子、一条 Reddit 反应、一张 Spotify 正在播放卡片，以及结尾的 Instagram 关注 CTA。每张卡片都是一个 HyperFrames 目录区块，编排正是其增值所在。"
+  },
+  "hyperframes-tiktok-karaoke-talking-head": {
+   "title": "HyperFrames：9:16 TikTok 出镜口播配卡拉 OK 字幕",
+   "summary": "一段竖屏 1080×1920 的 HyperFrames 短片——在面部摄像循环之上叠加 TTS 旁白的出镜口播，配卡拉 OK 式逐词同步字幕、动态下三分之一字幕条，以及结尾的 tiktok 关注叠层。对应 HyperFrames 学生套件中的 may-shorts-19 原型。"
+  },
+  "hyperframes-data-bar-chart-race": {
+   "title": "HyperFrames：动态条形图竞赛（NYT 风格）",
+   "summary": "一段 12 秒的 16:9 数据信息图——动态条形图加折线图，配错落有致的分类揭示、NYT 风格衬线标题、脚注来源、动态数值标签。直接基于 HyperFrames `data-chart` 目录区块构建。"
+  },
+  "hyperframes-flight-map-route": {
+   "title": "HyperFrames：Apple 风格航线地图（出发地 → 目的地）",
+   "summary": "一段 8 秒的 16:9 电影级航线地图——逼真地形缩放、飞机沿曲线路径从出发地滑向目的地的动画、标注的城市、动态距离计数器。直接基于 HyperFrames `nyc-paris-flight` 目录区块构建，可复用于任意城市组合。"
+  },
+  "hyperframes-website-to-video-promo": {
+   "title": "HyperFrames：网站转视频流水线（15 秒营销剪辑）",
+   "summary": "一段 15 秒的 16:9 HyperFrames 构图，以三种视口尺寸捕获实时网站，随后在它们之间做动画过渡，场景间配色散径向分裂。对应 hyperframes-sizzle 学生套件原型，其中网站即源素材。"
+  },
+  "live-action-anime-adaptation-water-vs-thunder-breathing-duel": {
+   "title": "真人版动漫改编：水之呼吸 vs. 雷之呼吸对决",
+   "summary": "一个高度详细的 15 秒提示词，用于生成动漫风格对决的真人版改编，呈现「水之呼吸」（蓝色水龙）对战「雷之呼吸」（金色闪电）。该 p"
+  },
+  "luxury-supercar-cinematic-narrative": {
+   "title": "豪华超跑电影级叙事",
+   "summary": "一个高度详细的多镜头电影级提示词，用于 Seedance 2.0，涉及一位时尚男子、杜宾犬，以及雾气缭绕山间环境中的一辆复古超跑。"
+  },
+  "magical-academy-storyboard-sequence": {
+   "title": "魔法学院分镜序列",
+   "summary": "一个详细的分镜风格提示词，用于刻画魔法少女在学院中的电影级序列，涵盖抵达、力量觉醒与魔法对决。"
+  },
+  "modern-rural-aesthetics-healing-short-film-video-prompt": {
+   "title": "现代乡村美学治愈系短片视频提示词",
+   "summary": "一个详细的三镜头提示词，用于 Seedance 2.0 生成现代乡村美学风格的治愈系电影级短片。它指定了风格（电影级广告、4K/8K、极致微距、自然"
+  },
+  "nightclub-flyer-atmospheric-animation": {
+   "title": "夜店传单氛围动画",
+   "summary": "一个细腻的动画提示词，用于 Seedance 2.0，在保持主体锁定的同时让背景与灯光元素鲜活起来"
+  },
+  "retro-hk-wuxia-film-aesthetic": {
+   "title": "复古港式武侠片美学",
+   "summary": "一个复杂的多段式视频提示词，重现 80-90 年代香港武侠片的美学风格，呈现一个角色从猫变为人的转变过程，并配以风格化镜头。"
+  },
+  "seedance-2-0-15-second-cinematic-japanese-romance-short-film": {
+   "title": "Seedance 2.0：15 秒电影级日系恋爱短片",
+   "summary": "一个高度详尽的 15 秒多场景提示词，专为 Seedance 2.0 设计，用于生成电影感、超写实的日本高中纯爱短片。该提示词指定了场景设定（空旷"
+  },
+  "seedance-2-0-80-year-old-rapper-mv": {
+   "title": "Seedance 2.0：80 岁说唱歌手 MV",
+   "summary": "一个详尽的 15 秒 Seedance 2.0 提示词，用于生成一支 16:9 横版街头说唱音乐视频（MV），主角是一位 80 岁的老太太。该提示词指定了风格（霓虹紫/蓝冷色调，曝"
+  },
+  "sequence-and-movement-instruction-for-martial-arts-video": {
+   "title": "武术视频的招式与动作编排说明",
+   "summary": "一个用于 Seedance 2.0 的视频提示词，指示模型根据角色设定图生成一段动作序列，重点呈现特定的动作和步法。"
+  },
+  "soul-switching-mirror-magic-sequence": {
+   "title": "灵魂互换的镜子魔法序列",
+   "summary": "一个叙事性视频提示词，描述在镜子前发生的灵魂互换魔法事件，并为每个片段提供了具体的镜头指令和情绪提示。"
+  },
+  "toaster-rocket-jumpscare": {
+   "title": "烤面包机火箭惊吓",
+   "summary": "一个写实家庭录像风格的镜头提示词，描述一位老人被烤面包机像火箭一样弹出面包吓了一跳。"
+  },
+  "traditional-dance-performance": {
+   "title": "传统舞蹈表演",
+   "summary": "一个面向 Seedance 2.0 的完整视频提示词，根据编舞和身份参考图生成一段优雅的传统舞蹈。"
+  },
+  "video-seedance-three-kingdoms-guanyu-slaying-yanliang": {
+   "title": "视频 - 三国 ARPG - 关羽斩颜良（Seedance 2.0）",
+   "summary": "一段约 10 秒的引擎内电影级动作序列，将配套图像模板 game-screenshot-three-kingdoms-guanyu-slaying-yanliang 鲜活呈现。关羽骑着赤兔马径直冲入敌军战阵，举起青龙偃月刀，对敌将颜良施以一记干净利落的劈砍。专为 Seedance 2.0 调校——严谨的镜头控制、一次决定性的攻击、干净的人马与刀刃物理表现、照片级真实光照，画面中绝无血腥（劈砍以一道金色气劲闪光暗示，而非任何血迹）。设计为配套图像模板的直接视频伴侣，使静态图与视频片段可成对呈现。参考图：关羽斩颜良截图模板。"
+  },
+  "video-seedance-three-kingdoms-lyubu-yuanmen-archery": {
+   "title": "视频 - 三国 ARPG - 吕布辕门射戟（Seedance 2.0）",
+   "summary": "一段约 10 秒的引擎内电影级动作序列，将配套图像模板 game-screenshot-three-kingdoms-lyubu-yuanmen-archery 鲜活呈现。吕布立于两军对峙的尘土飞扬的军营中央，拉开一张朱漆长弓，开弓满月稍作停顿，随即朝远处插在地上的方天画戟射出一支金光闪耀、蕴含气劲的箭。专为 Seedance 2.0 调校——严谨的镜头控制、一次决定性的节拍、干净且适配 HUD 的构图、流畅的弓箭物理表现、风沙与旗帜的动态，以及游戏内截图式的色彩调校。设计为配套图像模板的直接视频伴侣，使静态图与视频片段可成对呈现。参考图：吕布辕门射戟截图模板。"
+  },
+  "video-seedance-three-kingdoms-zhaoyun-cradle-escape": {
+   "title": "视频 - 三国 ARPG - 赵云怀抱突围（Seedance 2.0）",
+   "summary": "一段约 12 秒的引擎内电影级动作序列，将配套图像模板 game-screenshot-three-kingdoms-zhaoyun-cradle-escape 鲜活呈现。赵云骑着战马穿越残破的长坂坡战场，左臂臂弯中抱着幼主阿斗，右手挥舞长枪，以一记完美闪避（PERFECT DODGE）格挡来袭的攻击，并跃过一辆倾覆的战车杀出一条血路。专为 Seedance 2.0 调校——严谨的镜头控制、单次连贯的节拍、可信的单臂枪法、干净的战马物理表现，且幼儿绝无可见伤害。设计为配套图像模板的直接视频伴侣，使静态图与视频片段可成对呈现。参考图：赵云怀抱突围截图模板。"
+  },
+  "vintage-disney-style-pirate-crocodile-animation": {
+   "title": "复古迪士尼风格海盗鳄鱼动画",
+   "summary": "一个多场景叙事提示词，用于生成经典复古迪士尼风格的动画，主角是一只鳄鱼海盗和船上的鸟类海盗。"
+  },
+  "viral-k-pop-dance-choreography": {
+   "title": "爆红 K-pop 舞蹈编排",
+   "summary": "一个详尽的 Seedance 2.0 提示词，根据 16 格分镜参考图，让角色表演一段舞蹈。"
+  },
+  "wasteland-factory-chase": {
+   "title": "废土工厂追逐",
+   "summary": "一个电影级提示词，呈现一段高速沙漠废土场景，画面中有一座靠机械腿移动的工业工厂，以及一场反抗者的摩托车追逐戏。"
+  }
+ },
+ "promptCategories": {
+  "Advertising": "广告",
+  "Anime": "动漫",
+  "Anime / Manga": "动漫 / 漫画",
+  "App / Web Design": "应用 / 网页设计",
+  "Branding": "品牌塑造",
+  "Cinematic": "电影感",
+  "Data": "数据",
+  "Game UI": "游戏 UI",
+  "General": "通用",
+  "Illustration": "插画",
+  "Infographic": "信息图",
+  "Live Artifact": "实时看板",
+  "Marketing": "营销",
+  "Motion Graphics": "动态图形",
+  "Product": "产品",
+  "Profile / Avatar": "头像 / 形象",
+  "Short Form": "短视频",
+  "Social / Meme": "社交 / 表情包",
+  "Social Media Post": "社交媒体帖子",
+  "Travel": "旅行",
+  "VFX / Fantasy": "视觉特效 / 奇幻",
+  "VFX / HTML-in-Canvas": "视觉特效 / HTML-in-Canvas",
+  "Presentation": "演示文稿",
+  "Data-viz": "数据可视化",
+  "Explainer": "解说动画",
+  "Ambient": "氛围片段",
+  "Intro-outro": "片头 / 片尾",
+  "Social-shorts": "社交短视频",
+  "Product-demo": "产品演示"
+ },
+ "designSystemSummaries": {
+  "agentic": "以对话式 AI 为先的界面，控件极简、结果清晰，并为 agent 化工作流提供任务委派流程。",
+  "airbnb": "旅行交易市场。温暖的珊瑚色点缀、以摄影为驱动、圆润的 UI。",
+  "airtable": "表格与数据库的混合体。色彩丰富、友好亲切、结构化的数据美学。",
+  "ant": "结构化、面向企业的设计系统，强调清晰度、一致性与效率，适用于数据密集型 Web 应用。",
+  "apple": "消费电子产品。高级的留白、SF Pro 字体、电影级影像。",
+  "application": "采用紫色主题美学的应用看板，配有顶栏导航、卡片式布局以及开发者优先的工作流。",
+  "arc": "“为你浏览的浏览器。”半透明表面、渐变暖意、以侧边栏为先的布局。",
+  "artistic": "高对比、富有表现力的风格，搭配创意排版和大胆的色彩选择，打造视觉冲击力强的界面。",
+  "atelier-zero": "杂志级、以拼贴为驱动的视觉系统：温暖的纸张画布、超现实的\n石膏与建筑影像、超大号展示字体、细如发丝的分隔线、\n罗马数字章节标记以及细小的编辑式注释。\n灵感源自生产版本 v",
+  "bento": "模块化网格布局，配以卡片式区块、清晰的层级、柔和的间距和细微的视觉对比，打造井然有序、易于扫读的界面。",
+  "binance": "加密货币交易所。单色基调上以醒目的黄色作为点缀，营造交易大厅般的紧迫感。",
+  "bmw": "豪华汽车。深色高级质感界面，精准的德系工程美学。",
+  "bmw-m": "赛车性能子品牌。近乎纯黑的座舱质感界面，BMW M 三色点缀，锐利的工程几何线条。",
+  "bold": "以厚重字体、高对比配色和富有气势的布局，呈现强烈的视觉存在感。",
+  "brutalism": "粗犷的反设计美学，灵感源自混凝土建筑，采用未加修饰的元素、突兀的布局和功能至上的极简主义。",
+  "bugatti": "超级跑车品牌。电影般的纯黑画布，单色的简朴格调，气势恢宏的展示字体。",
+  "cafe": "以温馨咖啡馆为灵感的界面，暖色调、柔和字体与简洁布局，带来轻松惬意的浏览体验。",
+  "cal": "开源日程安排工具。简洁中性的 UI，面向开发者的极简风格。",
+  "canva": "视觉创作平台。鲜明的紫蓝渐变、宽松的留白与友好的几何造型。",
+  "cisco": "企业基础设施品牌。深色的信赖感界面，Cisco Blue 标志色，技术化的清晰呈现。",
+  "claude": "Anthropic 的 AI 助手。温暖的赤陶色点缀，简洁的编辑式布局。",
+  "clay": "创意机构。有机的造型、柔和的渐变与艺术指导风格的布局。",
+  "claymorphism": "柔和圆润、类似 3D 的造型，模拟可塑黏土质感，搭配俏皮蓬松的元素与多彩表面。",
+  "clean": "聚焦极简的设计，采用充裕的留白、清晰易读的字体和有限的配色，减少视觉杂乱。",
+  "clickhouse": "高速分析数据库。黄色点缀，技术文档风格。",
+  "cloudflare-kumo": "Cloudflare 面向现代 Web 应用的组件系统：语义化明暗主题令牌、紧凑的 Inter 字体层级、分层中性色表面、无障碍控件与图表配色指南。",
+  "cohere": "企业级 AI 平台。鲜艳的渐变，数据丰富的仪表盘美学。",
+  "coinbase": "加密货币交易所。简洁的蓝色品牌识别，注重信赖感，带有机构级的质感。",
+  "colorful": "鲜艳、高对比的配色与渐变，营造引人入胜、令人难忘的现代用户体验。",
+  "composio": "工具集成平台。现代深色风格，搭配多彩的集成图标。",
+  "contemporary": "当代极简设计，采用便当格栅、深色模式支持以及高性能、无障碍的布局。",
+  "corporate": "专业且契合品牌的设计，采用结构化网格、极简布局和一致的企业级模式。",
+  "cosmic": "未来科幻美学，采用深色主题、鲜艳的霓虹点缀和沉浸式的空间元素。",
+  "creative": "俏皮、角色驱动的设计，采用富有表现力的字体和醒目的图形，适用于落地页和创意项目。",
+  "cursor": "AI 优先的代码编辑器。流畅的深色界面，渐变点缀。",
+  "dashboard": "深色主题的云平台美学，采用模块化网格、玻璃质感面板和强烈的数据层级，适用于效率仪表盘。",
+  "default": "简洁、注重产品感的默认风格，适用于 B2B 工具、仪表盘和功能性页面。",
+  "discord": "语音 / 聊天平台。深邃的蓝紫色，深色优先的界面，俏皮的点缀瞬间。",
+  "dithered": "点阵渲染技法，用有限的配色模拟明暗层次，营造怀旧复古、高对比的视觉效果。",
+  "doodle": "手绘速写风格，搭配涂鸦、手写字体和不规整的线条，营造俏皮随性的氛围。",
+  "dramatic": "高对比、戏剧化的设计，采用醒目的布局、沉浸式的视觉和不拘一格的构图，牢牢吸引注意力。",
+  "duolingo": "语言学习平台。明亮的猫头鹰绿，厚实的阴影，游戏化的欢乐感。",
+  "editorial": "以杂志为灵感的编辑式布局，采用精致的衬线字体、结构化网格和优雅的阅读体验。",
+  "elegant": "优雅精致的美学，采用细腻的字体、极简的配色和考究的布局，散发出高级感。",
+  "elevenlabs": "AI 语音平台。深色电影感 UI，音频波形美学。",
+  "energetic": "动感鲜明的风格，采用粗描边、几何造型、高对比配色和富有表现力的字体，传递动感与活力。",
+  "enterprise": "简洁、高对比的企业级设计，面向数据驱动的工作流，采用直观的拖放模式和结构化布局。",
+  "expo": "React Native 平台。深色主题，紧凑的字间距，以代码为中心。",
+  "expressive": "鲜艳、个性鲜明的设计，采用醒目的色彩、俏皮的图形和动感的布局，在创意与结构之间取得平衡。",
+  "fantasy": "以游戏为灵感的奇幻美学，采用醒目的高级视觉、丰富的配色和沉浸式的主题元素。",
+  "ferrari": "豪华汽车。明暗对照的编辑式风格，Ferrari Red 点缀，电影感的黑色。",
+  "figma": "协作设计工具。明快的多彩配色，活泼又不失专业。",
+  "flat": "二维极简风格，配色鲜明，排版干净，不使用 3D 效果，打造快速易用的界面。",
+  "framer": "网站构建工具。大胆的黑蓝配色，动效优先，设计感十足。",
+  "friendly": "亲切直观的设计，元素圆润，留白充足，搭配柔和的粉彩配色。",
+  "futuristic": "前瞻性的设计，采用科技感字体、现代布局，以及流畅、创新驱动的美学。",
+  "github": "代码优先的平台。功能密集，蓝底白字般的精准，基于 Primer 设计基底。",
+  "glassmorphism": "磨砂玻璃效果，半透明层叠、微妙模糊与发光边框，营造层次感与现代优雅气质。",
+  "gradient": "平滑的色彩过渡与渐变丰富的表面，为现代、活泼的界面增添视觉层次。",
+  "hashicorp": "基础设施自动化。企业级简洁，黑白配色。",
+  "hud": "战斗机／直升机平视显示器。近黑底上的荧光绿，全大写数据叠层，棱角分明的几何造型。在高速与高空下毫无歧义。",
+  "huggingface": "机器学习社区中心。明亮的黄色点缀，等宽字体标识，欢快而密集。",
+  "ibm": "企业技术。Carbon 设计系统，结构化的蓝色调。",
+  "intercom": "客户消息沟通。友好的蓝色调，对话式 UI 模式。",
+  "kami": "编辑式纸张体系：温暖的羊皮纸画布、墨蓝点缀、衬线主导的层级结构。专为简历、单页文档、白皮书、作品集、幻灯片等而打造——一切应有高品质印刷质感而非 UI 感的内容。默认多语言支持。",
+  "kraken": "加密货币交易。紫色点缀的深色 UI，数据密集的仪表盘。",
+  "lamborghini": "超跑品牌。纯黑表面，金色点缀，戏剧化的大写排版。",
+  "levels": "以转化为核心的设计，消除阻力，通过清晰、信任与速度引导用户采取行动。",
+  "linear-app": "项目管理。极致简约、精准，紫色点缀。",
+  "lingo": "活泼极简的设计，明亮的色彩、圆润的造型、有触感的 3D 边框，以及友好的插画，营造平易近人的界面。",
+  "loom": "Loom 异步视频。紫色主色，友好的表面，视频优先的布局。干净专业而不显刻板。",
+  "lovable": "AI 全栈构建工具。活泼的渐变，友好的开发者美学。",
+  "luxury": "高端深色美学，醒目的标题、单色调配色与高级质感，打造奢侈品牌体验。",
+  "mastercard": "全球支付网络。温暖的奶油色画布，轨道胶囊造型，编辑式的暖意。",
+  "material": "Google 的 Material Design，具有层叠表面、动态主题、内置动效与响应式跨平台模式。",
+  "meta": "科技零售门店。摄影优先，明暗二元表面，Meta Blue 行动召唤按钮。",
+  "minimal": "删繁就简的设计，强调留白、干净的排版与克制的配色，追求极致的清晰与专注。",
+  "minimax": "AI 模型供应商。醒目的深色界面，搭配霓虹点缀。",
+  "mintlify": "文档平台。干净、绿色点缀、为阅读优化。",
+  "miro": "可视化协作。明亮的黄色点缀，无限画布美学。",
+  "mission-control": "太空／航天任务监控。深色指挥中心，琥珀色遥测数据，等宽字体般的精准。功能性清晰高于一切。",
+  "mistral-ai": "开放权重 LLM 供应商。法式工程的极简主义，紫色调。",
+  "modern": "当代编辑式风格，采用衬线字体、极简配色与干净布局，打造精致的数字产品。",
+  "mongodb": "文档数据库。绿叶品牌标识，专注开发者文档。",
+  "mono": "等宽字体主导、矩阵风格的设计，高对比元素、紧凑密集，散发黑客时尚气息。",
+  "neobrutalism": "现代演绎的粗野主义，大胆的边框、鲜艳的点缀色，在温暖表面上呈现原始、高对比的布局。",
+  "neon": "电光霓虹辉光效果，搭配高对比配色，打造大胆吸睛的界面。",
+  "neumorphism": "柔和的浮凸 UI 元素，在单色表面上结合内外阴影，营造有触感的嵌入式观感。",
+  "nike": "运动零售。单色 UI，超大号大写字体，全幅摄影。",
+  "notion": "一体化工作空间。温暖的极简主义，衬线标题，柔和的表面。",
+  "nvidia": "GPU 计算。绿黑能量配色，技术性的力量美学。",
+  "ollama": "在本地运行 LLM。终端优先，极简单色。",
+  "openai": "沉静、近乎单色的体系，以深青黑为基调，搭配充裕留白与编辑式排版。",
+  "opencode-ai": "AI 编程平台。以开发者为中心的深色主题。",
+  "pacman": "复古街机风格设计，采用像素字体、虚线边框、活泼的高对比色彩与 8-bit 游戏美学。",
+  "paper": "纸质纹理、印刷风格的设计，色彩极简，衬线/无衬线排版干净，并具有可触的表面质感。",
+  "perplexity": "对话式 AI 搜索引擎。深暗画布、锐利排版、单一紫罗兰点缀色、密集的信息层级。",
+  "perspective": "空间纵深设计，运用等距视图、消失点与分层元素，借助类 3D 的真实感引导注意力。",
+  "pinterest": "视觉发现。红色点缀、瀑布流网格、图片优先。",
+  "playstation": "游戏主机零售。三层界面通道式布局、沉稳权威的展示字体、青色悬停放大效果。",
+  "posthog": "产品分析。活泼的刺猬品牌形象，对开发者友好的深色 UI。",
+  "premium": "Apple 风格的高端美学，间距精准、排版现代，呈现精致考究的视觉语言。",
+  "professional": "精致、可直接用于商务的设计，搭配现代排版、结构化布局与值得信赖的视觉识别。",
+  "publication": "面向书籍、杂志与报告的印刷风格视觉语言，采用编辑式网格与富有表现力的排版。",
+  "raycast": "效率启动器。流畅的深色金属质感，搭配鲜明的渐变点缀色。",
+  "refined": "精心甄选的现代极简风格，搭配优雅的衬线排版与低调、考究的配色。",
+  "renault": "法国汽车品牌。明快的极光渐变、NouvelR 字体、大胆的活力气质。",
+  "replicate": "通过 API 运行 ML 模型。简洁的白色画布，以代码为先。",
+  "resend": "邮件 API。极简深色主题，等宽字体点缀。",
+  "retro": "怀旧复古设计，采用复古风格排版、高对比度的复古配色与怀旧的视觉元素。",
+  "revolut": "数字银行。流畅的深色界面、渐变卡片、金融科技般的精准感。",
+  "runwayml": "AI 视频生成。电影感深色 UI，富媒体布局。",
+  "sanity": "无头 CMS。红色点缀，内容优先的编辑式布局。",
+  "sentry": "错误监控。深色仪表盘、数据密集、粉紫点缀色。",
+  "shadcn": "Shadcn/ui 风格的设计，组件极简干净，单色配色，采用 utility-first 模式。",
+  "shopify": "电商平台。深色优先的电影感，霓虹绿点缀色，超细字重。",
+  "simple": "直白、不加修饰的设计，排版干净、色彩中性、布局直观，不喧宾夺主。",
+  "skeumorphism": "对现实世界的拟物化，运用纹理表面、3D 效果与熟悉的物理隐喻，打造直观的数字界面。",
+  "slack": "职场协作平台。茄紫为主色、多彩 logo 配色、浅色界面搭配深色侧边栏，温暖而亲切。",
+  "sleek": "现代极简美学，线条干净、配色克制有意、交互细腻、间距一致。",
+  "spacex": "航天科技。极致黑白、满版图像、未来感十足。",
+  "spacious": "充裕的留白、一致的内边距与基于网格的布局，打造干净、易读、有呼吸感的界面。",
+  "spotify": "音乐流媒体。深色背景上的鲜明绿色、大胆字体、以专辑封面为驱动。",
+  "starbucks": "全球咖啡零售品牌。四层绿色体系、温暖的奶油色画布、全圆角胶囊按钮。",
+  "storytelling": "叙事驱动的设计，运用视觉、文案与交互，引导用户走过引人入胜、富有情感共鸣的旅程。",
+  "stripe": "支付基础设施。标志性紫色渐变、300 字重的优雅感。",
+  "supabase": "开源的 Firebase 替代方案。深翡翠绿主题，以代码为先。",
+  "superhuman": "高速邮件客户端。高端深色 UI、键盘优先、紫色光晕。",
+  "tesla": "电动汽车。极致做减法、满视口摄影、近乎隐形的 UI。",
+  "tetris": "经典方块游戏风格设计，色彩活泼、展示字体粗壮、布局紧凑且充满活力。",
+  "theverge": "科技编辑媒体。酸性薄荷绿与紫外线点缀色、Manuka 展示字体、锐舞传单式的故事卡片。",
+  "together-ai": "开源 AI 基础设施。技术化的蓝图风格设计。",
+  "totality-festival": "宇宙高级感、玻璃拟态的深色系统，捕捉日全食那种震撼人心的敬畏感——黑曜石质感的表面、琥珀色的「日冕」高光，以及青色的大气氛围点缀。",
+  "trading-terminal": "Bloomberg 风格的金融交易终端。仅深色模式、数据密集、青色/珊瑚色的买入/卖出信号。所有内容在两米开外也能一眼看清。",
+  "uber": "出行平台。强烈的黑白对比、紧凑的字体、都市活力。",
+  "urdu": "乌尔都语优先的数字体验，原生支持 RTL（从右到左）排版、Nastaliq 书法字体，以及双语的和谐统一。",
+  "vercel": "前端部署。黑白精准排版，Geist 字体。",
+  "vibrant": "活泼、多彩的设计，搭配大胆俏皮的字体、温暖的色彩点缀，以及充满动感的视觉活力。",
+  "vintage": "1950 至 1990 年代的怀旧风，带有拟物化细节、颗粒质感、复古调色板，以及像素风字体。",
+  "vodafone": "全球电信品牌。气势磅礴的大写展示字体，Vodafone 红色章节色带。",
+  "voltagent": "AI agent 框架。虚空黑画布、翡翠绿点缀、终端原生风格。",
+  "warm-editorial": "以衬线字体为主导的杂志美学。暖白纸面上的赤陶色点缀——\n适合长文、社论以及品牌主导的营销页面。",
+  "warp": "现代终端。类 IDE 的深色界面，基于命令块的命令行 UI。",
+  "webex": "协作平台。富有动势的字体、蓝色操作体系、多用户色彩点缀光谱。",
+  "webflow": "可视化网站搭建工具。以蓝色为点缀，精致的营销站点美学。",
+  "wechat": "面向微信小程序、公众号及开放生态扩展的品牌视觉语言。",
+  "wired": "科技杂志。纸白色大报式的密集排版、定制衬线展示字体、等宽副标题、墨蓝色链接。",
+  "wise": "汇款转账。明亮的绿色点缀，友好而清晰。",
+  "x-ai": "Elon Musk 的 AI 实验室。极简单色、未来主义极简风。",
+  "xiaohongshu": "生活方式 UGC 社交平台。单一品牌红、宽裕的圆角、内容优先。",
+  "zapier": "自动化平台。温暖的橙色，友好的插画驱动风格。"
+ },
+ "designSystemCategories": {
+  "AI & LLM": "AI 与大模型",
+  "Automotive": "汽车",
+  "Backend & Data": "后端与数据",
+  "Bold & Expressive": "大胆而富有表现力",
+  "Creative & Artistic": "创意与艺术",
+  "Design & Creative": "设计与创意",
+  "Developer Tools": "开发者工具",
+  "E-Commerce & Retail": "电商与零售",
+  "Editorial & Print": "社论与印刷",
+  "Editorial / Personal / Publication": "社论 / 个人 / 出版",
+  "Editorial · Studio": "社论 · 工作室",
+  "Fintech & Crypto": "金融科技与加密货币",
+  "Layout & Structure": "布局与结构",
+  "Media & Consumer": "媒体与消费",
+  "Modern & Minimal": "现代与极简",
+  "Morphism & Effects": "拟态与特效",
+  "Productivity & SaaS": "生产力与 SaaS",
+  "Professional & Corporate": "专业与企业",
+  "Retro & Nostalgic": "复古与怀旧",
+  "Social & Messaging": "社交与即时通讯",
+  "Starter": "入门",
+  "Themed & Unique": "主题与特色"
+ },
+ "promptMissing": {
+  "profile-avatar-seedream-high-fashion-dreamy-portrait": {
+   "title": "头像 · Seedream 高级时装梦幻肖像",
+   "summary": "Seedream 5.0 Pro 人像提示词：暗调梦幻的高级时装大片，精致布光、细腻妆容与竖幅全身构图。"
+  },
+  "social-media-post-seedream-squishcraft-kids-clay-ad": {
+   "title": "社媒帖 · Seedream 童趣手工粘土广告",
+   "summary": "面向 Seedream 5.0 Pro 的儿童手工产品广告提示词：俏皮粘土套装、明快的产品排版与温暖的商业布光。"
+  },
+  "zelda-style-forbidden-city-game-screenshot": {
+   "title": "塞尔达风格 · 故宫游戏截图",
+   "summary": "生成 16:9 原创实机截图风格的游戏画面提示词：林克与塞尔达探索故宫等现实地标，保留塞尔达传说式的冒险氛围。"
+  },
+  "video-seedance-desk-hologram-ar-realdesk": {
+   "title": "视频 · 真实桌面全息 AR（Seedance 2.0）",
+   "summary": "两阶段 Seedance 2.0 工作流：先在真实开发桌面上锁定一张照片级关键帧，再图生成为约 15 秒的 9:16 全息 AR 视频。"
+  }
+ },
+ "designSystemMissing": {
+  "tom-modern": "编辑格调的现代设计体系：中性底色、朱红点缀、锐利直角与 Geist 字体，结构严谨。"
+ },
+ "designTemplateCopy": {
+  "aster-atelier": {
+   "title": "Aster · 星穹创意工作室",
+   "summary": "艺术创意工作室官网：古典影像、钴蓝天空、优雅衬线字体与精致图文排版。"
+  },
+  "audio-jingle": {
+   "title": "音频铃声",
+   "summary": "生成铃声、背景音乐、配音与音效，自动路由到音乐、语音或音效引擎。"
+  },
+  "blog-post": {
+   "title": "博客文章",
+   "summary": "长篇博客 / 文章版式：刊头、头图占位、正文配图与引言、作者署名与相关推荐。"
+  },
+  "clinical-case-report": {
+   "title": "临床病例报告",
+   "summary": "结构化病例展示，用于查房、学术会议与病历记录，支持 SOAP 或叙述式写法。"
+  },
+  "contact-widget": {
+   "title": "联系组件",
+   "summary": "可嵌入页面的联系信息与留言表单组件。"
+  },
+  "critique": {
+   "title": "设计评审",
+   "summary": "对项目内任意 HTML 作品做五维专家评审：理念、视觉层级、细节、功能与创新。"
+  },
+  "dashboard": {
+   "title": "数据仪表盘",
+   "summary": "单文件后台分析仪表盘：固定侧边栏、顶栏搜索、KPI 卡片与图表网格。"
+  },
+  "dating-web": {
+   "title": "交友匹配看板",
+   "summary": "消费级交友 / 匹配平台看板：左侧导航、社区动态条、KPI 与 30 天匹配数据。"
+  },
+  "dcf-valuation": {
+   "title": "DCF 估值分析",
+   "summary": "上市公司现金流折现估值与内在价值分析，适用于 DCF、公允价值类需求。"
+  },
+  "digital-eguide": {
+   "title": "数字电子指南",
+   "summary": "双页电子指南预览：封面（标题、作者、要点统计、目录）与内容内页。"
+  },
+  "docs-page": {
+   "title": "文档页",
+   "summary": "文档站点页：内联侧边导航、可滚动正文与右侧目录。"
+  },
+  "email-marketing": {
+   "title": "营销邮件",
+   "summary": "品牌新品发布邮件：刊头、头图、斜体强调的主标题、正文与主 CTA。"
+  },
+  "eng-runbook": {
+   "title": "运维手册",
+   "summary": "工程运维手册：服务概览、告警表、仪表盘链接、常用操作命令与值班轮换。"
+  },
+  "finance-report": {
+   "title": "财务报告",
+   "summary": "季度 / 月度财务报告：KPI、营收与消耗图表、损益摘要表与展望。"
+  },
+  "flowai-live-dashboard-template": {
+   "title": "FlowAI 团队看板",
+   "summary": "FlowAI 风格团队管理仪表盘：成员、团队详情、活动日志三页签与 KPI 统计。"
+  },
+  "gamified-app": {
+   "title": "游戏化应用原型",
+   "summary": "多屏游戏化移动应用原型：深色展台上三部手机，覆盖封面、每日任务与成就。"
+  },
+  "github-dashboard": {
+   "title": "GitHub 仓库分析",
+   "summary": "仓库数据看板：星标、复刻、贡献者、issue / PR、近期活动与核心贡献者。"
+  },
+  "guizang-ppt": {
+   "title": "像世界级 CMO 一样写年度营销计划",
+   "summary": "市场与增长演示：把发布、活动与品牌计划绑定到增长和管线结果。"
+  },
+  "hr-onboarding": {
+   "title": "新员工入职计划",
+   "summary": "单页入职计划：首周安排、导师与经理介绍、学习路径、设备清单与欢迎语。"
+  },
+  "html-ppt": {
+   "title": "咨询交付演示",
+   "summary": "把诊断、框架与项目工作转化为客户可落地的行动方案。"
+  },
+  "html-ppt-course-module": {
+   "title": "课程模块 · 新人培训",
+   "summary": "面向酒店新员工的首 30 天入职模块：行为、练习、检查与经理跟进。"
+  },
+  "html-ppt-graphify-dark-graph": {
+   "title": "暗色图谱 · 商业论证",
+   "summary": "插件市场的功能商业论证：用户痛点、方案、取舍与成功指标。"
+  },
+  "html-ppt-hermes-cyber-terminal": {
+   "title": "赛博终端 · 模型选型",
+   "summary": "OpenDesign + BYOK：选择与接入自有模型，成本、质量与路由决策。"
+  },
+  "html-ppt-knowledge-arch-blueprint": {
+   "title": "知识架构蓝图 · 事故复盘",
+   "summary": "事故复盘：守护进程重启的数据缺陷、根因、修复与系统性改进。"
+  },
+  "html-ppt-obsidian-claude-gradient": {
+   "title": "黑曜渐变 · 企业 AI 采纳",
+   "summary": "企业 AI 采纳简报：本地优先智能体、风险控制、ROI 与推广计划。"
+  },
+  "html-ppt-pitch-deck": {
+   "title": "融资路演 · Demo Day",
+   "summary": "路演 Pitch：钩子、增长数据、护城河与融资诉求。"
+  },
+  "html-ppt-presenter-mode-reveal": {
+   "title": "演讲者模式 · 现场演示",
+   "summary": "从一句话提示到可运行设计的现场演示：流程与实时操作。"
+  },
+  "html-ppt-product-launch": {
+   "title": "产品发布 · 团队采纳",
+   "summary": "OpenDesign Teams 发布与推广提案，面向考虑替换封闭云工具的中型设计团队。"
+  },
+  "html-ppt-taste-brutalist": {
+   "title": "粗野主义 · CRT 终端风",
+   "summary": "16:9 HTML 演示：战术遥测 / CRT 终端质感，炭黑底、白色等宽字体、警示红点缀。"
+  },
+  "html-ppt-taste-editorial": {
+   "title": "社论极简风演示",
+   "summary": "16:9 HTML 演示：暖奶油底、衬线标题配无衬线正文、极细分割线与大留白。"
+  },
+  "html-ppt-tech-sharing": {
+   "title": "技术分享 · 内幕解析",
+   "summary": "Agent 流、沙箱与产物机制的技术深潜分享。"
+  },
+  "html-ppt-testing-safety-alert": {
+   "title": "数据治理 · 安全简报",
+   "summary": "医院数据治理简报：患者数据风险、控制框架、问责机制与董事会审批。"
+  },
+  "html-ppt-weekly-report": {
+   "title": "周报 · 增长复盘",
+   "summary": "每周增长复盘：星标、安装与激活数据，关键驱动因素与建议动作。"
+  },
+  "html-ppt-xhs-pastel-card": {
+   "title": "小红书粉彩卡 · 个人宣言",
+   "summary": "一年「说 yes」的故事型演示：前提、片段、转折与落点。"
+  },
+  "html-ppt-xhs-white-editorial": {
+   "title": "白底编辑风 · 晋升答辩",
+   "summary": "高级工程师晋升材料：职责范围、证明时刻、产出物与影响力。"
+  },
+  "html-ppt-zhangzara-8-bit-orbit": {
+   "title": "8-bit 复古街机合集",
+   "summary": "一位玩家的复古街机收藏之旅：痴迷、寻觅与这些机器的意义。"
+  },
+  "html-ppt-zhangzara-biennale-yellow": {
+   "title": "当代艺术双年展策展",
+   "summary": "双年展策展陈述：主题、展厅、作品与观众参观动线。"
+  },
+  "html-ppt-zhangzara-block-frame": {
+   "title": "创业公司路演改造",
+   "summary": "把杂乱的创业公司 deck 重构成董事会级体系：诊断、页面语法与重建的证明页。"
+  },
+  "html-ppt-zhangzara-blue-professional": {
+   "title": "高管季度回顾（QBR）",
+   "summary": "面向执委会的季度业务回顾：进展、停滞点与资源重配诉求。"
+  },
+  "html-ppt-zhangzara-bold-poster": {
+   "title": "A 轮增长故事",
+   "summary": "A 轮融资叙事：增长曲线、扩张动作与为何具备风投级规模。"
+  },
+  "html-ppt-zhangzara-broadside": {
+   "title": "产品发布公告",
+   "summary": "新品发布与媒体叙事：标题、核心论据与行动号召。"
+  },
+  "html-ppt-zhangzara-capsule": {
+   "title": "产品经理年终自评",
+   "summary": "产品经理年度自评：角色、成果、收获与诉求，全部有据可依。"
+  },
+  "html-ppt-zhangzara-cartesian": {
+   "title": "经济学毕业论文",
+   "summary": "关于地方最低工资上涨对就业影响的经济学论文：识别策略、证据与局限。"
+  },
+  "html-ppt-zhangzara-cobalt-grid": {
+   "title": "续约与席位扩展商业论证",
+   "summary": "老客户的续约与席位扩展商业案例：已实现价值、用量证明与扩展 ROI。"
+  },
+  "html-ppt-zhangzara-coral": {
+   "title": "社区增长战役",
+   "summary": "跨 GitHub、Discord 与 X 的社区增长计划：增长飞轮、内容日历与管线测算。"
+  },
+  "html-ppt-zhangzara-creative-mode": {
+   "title": "户外品牌视觉识别",
+   "summary": "户外品牌视觉识别系统发布：标志、色彩、字体与一致性规范。"
+  },
+  "html-ppt-zhangzara-daisy-days": {
+   "title": "客户成功培训工作坊",
+   "summary": "面向项目管理应用用户的客户成功工作坊：首次价值路径与留存习惯。"
+  },
+  "html-ppt-zhangzara-editorial-tri-tone": {
+   "title": "文化杂志改版设计",
+   "summary": "文化杂志改版的字体与色彩系统：网格、三色调色板与版式套件。"
+  },
+  "html-ppt-zhangzara-grove": {
+   "title": "城市树冠政策提案",
+   "summary": "市政城市树木覆盖率政策提案：公共需求、证据、方案与资金决策。"
+  },
+  "html-ppt-zhangzara-long-table": {
+   "title": "单位经济与 BYOK 成本模型",
+   "summary": "单位经济与自带密钥（BYOK）成本模型：假设、敏感性分析与规模效应。"
+  },
+  "html-ppt-zhangzara-mat": {
+   "title": "区域连锁商超利润修复",
+   "summary": "区域连锁商超的利润恢复诊断：核心判断、驱动因素树、优先级与路线图。"
+  },
+  "html-ppt-zhangzara-monochrome": {
+   "title": "CRISPR 基因编辑研究提案",
+   "summary": "镰状细胞病 CRISPR 碱基编辑研究提案：假设、方法、里程碑与风险。"
+  },
+  "html-ppt-zhangzara-neo-grid-bold": {
+   "title": "设计师晋升作品集",
+   "summary": "资深设计师晋升作品集叙事：三个案例及其背后的工艺与判断。"
+  },
+  "html-ppt-zhangzara-peoples-platform": {
+   "title": "公共交通资金提案",
+   "summary": "面向市议会的公共交通资金提案：客流需求、方案、风险控制与诉求。"
+  },
+  "html-ppt-zhangzara-pin-and-paper": {
+   "title": "城市传粉昆虫调研",
+   "summary": "野外生物学校级论文：城市传粉昆虫下降的调查设计、数据、贡献与局限。"
+  },
+  "html-ppt-zhangzara-pink-script": {
+   "title": "结婚纪念日影像随笔",
+   "summary": "结婚纪念致敬影像随笔：十年场景、转折点与相守的意义。"
+  },
+  "html-ppt-zhangzara-playful": {
+   "title": "零售门店销售培训",
+   "summary": "门店顾问式销售培训：销售流程、角色扮演与提升转化的日常习惯。"
+  },
+  "html-ppt-zhangzara-raw-grid": {
+   "title": "音乐节海报系列案例",
+   "summary": "音乐节粗野主义海报系列案例研究：概念、视觉系统与多尺寸延展。"
+  },
+  "html-ppt-zhangzara-retro-windows": {
+   "title": "钓鱼邮件识别培训",
+   "summary": "IT 安全意识培训：识别钓鱼邮件的破绽、演练与最初 60 秒的应对。"
+  },
+  "html-ppt-zhangzara-retro-zine": {
+   "title": "消失的街角小店街区志",
+   "summary": "关于正在消失的街角小店的街区志：人物肖像、口述与街区的失去。"
+  },
+  "html-ppt-zhangzara-sakura-chroma": {
+   "title": "京都樱花季旅行影像",
+   "summary": "京都樱花季旅行摄影随笔：抵达、满开到旅程定格的那一刻。"
+  },
+  "html-ppt-zhangzara-scatterbrain": {
+   "title": "毕业设计 · 导向标识系统",
+   "summary": "设计学院毕业设计：交通枢纽的公共导向系统——任务书、过程与成果。"
+  },
+  "html-ppt-zhangzara-signal": {
+   "title": "战略备忘录 · 是否变现",
+   "summary": "战略备忘录：插件仓库现在变现还是继续等待——选项、风险与建议。"
+  },
+  "html-ppt-zhangzara-soft-editorial": {
+   "title": "传统保险公司数字化转型",
+   "summary": "老牌保险公司的数字化转型路线图：诊断、分步下注与运营节奏。"
+  },
+  "html-ppt-zhangzara-stencil-tablet": {
+   "title": "制造监管安全合规审查",
+   "summary": "制造业监管方的安全合规审查：发现、证据链与整改要求。"
+  },
+  "html-ppt-zhangzara-studio": {
+   "title": "摄影工作室作品与报价",
+   "summary": "摄影工作室的作品集与报价 deck：代表作、流程与套餐。"
+  },
+  "html-ppt-zhangzara-vellum": {
+   "title": "人文讲座 · 透视与制图",
+   "summary": "人文学科讲座：文艺复兴线性透视如何重塑早期制图学——文献、论证与证据。"
+  },
+  "hyperframes": {
+   "title": "HyperFrames 视频合成",
+   "summary": "用 HyperFrames 创作视频合成、动画、标题卡、字幕、配音与音频响应画面。"
+  },
+  "ib-pitch-book": {
+   "title": "投行路演手册",
+   "summary": "投资者路演手册：市场地图、护城河、单位经济与融资诉求，达到分析师级尽职调查标准。"
+  },
+  "image-poster": {
+   "title": "图像海报",
+   "summary": "单张图像生成技能：海报、主视觉与编辑插画，默认使用 gpt-image-2，也支持其他供应商。"
+  },
+  "invoice": {
+   "title": "发票",
+   "summary": "可打印发票页：收发方信息、明细表、税额分解、合计与付款说明。"
+  },
+  "kami-deck": {
+   "title": "Kami 演示文稿",
+   "summary": "Kami 风格的演示文稿模板。"
+  },
+  "kami-landing": {
+   "title": "Kami 落地页",
+   "summary": "Kami 风格的产品落地页模板。"
+  },
+  "kanban-board": {
+   "title": "看板任务板",
+   "summary": "看板 / 任务板：待办、进行中、评审中、已完成四列，可拖拽卡片、负责人头像与泳道。"
+  },
+  "last30days": {
+   "title": "近 30 天社区趋势研究",
+   "summary": "近 30 天社区与社交趋势调研：当下人们在讨论什么、情绪走向与近期话题。"
+  },
+  "live-artifact": {
+   "title": "实时制品看板",
+   "summary": "创建可刷新、可审计的 OpenDesign 制品，数据来自连接器或本地数据。"
+  },
+  "live-dashboard": {
+   "title": "实时数据看板",
+   "summary": "实时刷新的数据看板模板。"
+  },
+  "magazine-poster": {
+   "title": "杂志海报",
+   "summary": "编辑风格海报：新闻纸质感、日期行、超大衬线标题、双栏正文与斜体点缀。"
+  },
+  "meeting-notes": {
+   "title": "会议纪要",
+   "summary": "会议纪要页：标题栏与参会人、议程清单、决议区块、行动项表与下次会议安排。"
+  },
+  "mobile-app": {
+   "title": "移动应用界面",
+   "summary": "手机应用界面：在像素级还原的 iPhone 15 Pro 边框内呈现。"
+  },
+  "mobile-onboarding": {
+   "title": "移动端引导流程",
+   "summary": "多屏移动端引导流程：三部手机并排展示闪屏、价值主张与登录。"
+  },
+  "motion-frames": {
+   "title": "动态单帧设计",
+   "summary": "带循环 CSS 动画的单帧动态设计：旋转文字环、动效地球、计时器与视差标签。"
+  },
+  "open-design-landing": {
+   "title": "OpenDesign 落地页",
+   "summary": "OpenDesign 品牌主站落地页模板。"
+  },
+  "open-design-landing-deck": {
+   "title": "OpenDesign 落地页演示",
+   "summary": "OpenDesign 落地页演示文稿模板。"
+  },
+  "orbit-general": {
+   "title": "Orbit 通用简报",
+   "summary": "Open Orbit 简报：当用户连接两个及以上服务时，汇总过去 24 小时的动态。"
+  },
+  "orbit-github": {
+   "title": "Orbit · GitHub 简报",
+   "summary": "Open Orbit 简报：仅连接 GitHub 时汇总过去 24 小时的仓库动态。"
+  },
+  "orbit-gmail": {
+   "title": "Orbit · Gmail 简报",
+   "summary": "Open Orbit 简报：仅连接 Gmail 时汇总过去 24 小时的邮件动态。"
+  },
+  "orbit-linear": {
+   "title": "Orbit · Linear 简报",
+   "summary": "Open Orbit 简报：仅连接 Linear 时汇总过去 24 小时的事项动态。"
+  },
+  "orbit-notion": {
+   "title": "Orbit · Notion 简报",
+   "summary": "Open Orbit 简报：仅连接 Notion 时汇总过去 24 小时的页面动态。"
+  },
+  "pm-spec": {
+   "title": "产品需求文档（PRD）",
+   "summary": "单页 PRD：问题、成功指标、范围、用户故事、设计说明、上线计划与开放问题。"
+  },
+  "pricing-page": {
+   "title": "定价页",
+   "summary": "独立定价页：页头、套餐分级、功能对比表与常见问题。"
+  },
+  "replit-deck": {
+   "title": "决策文档 · 技术管理",
+   "summary": "面向产品与技术管理：把 PRD、路线图、RFC、架构评审与复盘转化为决策文档。"
+  },
+  "saas-landing": {
+   "title": "SaaS 落地页",
+   "summary": "SaaS 产品落地页模板。"
+  },
+  "simple-deck": {
+   "title": "运营复盘 · 可持续增长",
+   "summary": "运营回顾：增长、消耗与可持续路径，同时坚持开放理念。"
+  },
+  "social-carousel": {
+   "title": "社交媒体轮播卡",
+   "summary": "三张 1080×1080 方图组成的社媒轮播：三幅电影感品牌画面与连贯的标题。"
+  },
+  "social-media-dashboard": {
+   "title": "社交媒体数据看板",
+   "summary": "面向创作者的社媒分析仪表盘：平台切换、KPI 指标、互动趋势与内容表现。"
+  },
+  "social-media-matrix-tracker-template": {
+   "title": "社媒矩阵数据追踪面板",
+   "summary": "数据密集的社媒矩阵追踪面板：多平台账号、内容表现与增长趋势。"
+  },
+  "sprite-animation": {
+   "title": "像素精灵动画讲解片",
+   "summary": "像素 / 精灵风格动画讲解页：奶油舞台、大号年份与像素风吉祥物。"
+  },
+  "team-okrs": {
+   "title": "团队 OKR 追踪",
+   "summary": "OKR 追踪页：季度横幅、三组目标与关键结果进度条、负责人与状态标签。"
+  },
+  "trading-analysis-dashboard-template": {
+   "title": "交易分析仪表盘",
+   "summary": "专业交易分析仪表盘模板：明暗主题切换、行情面板、图表交互与数据表格。"
+  },
+  "tweaks": {
+   "title": "参数化调节面板",
+   "summary": "为任意 HTML 作品添加侧边实时控件：强调色、字号比例、密度、动效与主题。"
+  },
+  "video-shortform": {
+   "title": "短视频生成",
+   "summary": "短视频生成技能：3–10 秒产品展示、动效预告与氛围循环，默认 Seedance 2。"
+  },
+  "waitlist-page": {
+   "title": "候补名单页",
+   "summary": "产品候补名单落地页模板。"
+  },
+  "web-prototype": {
+   "title": "通用网页原型",
+   "summary": "通用桌面网页原型：单文件自包含 HTML，通过复制模板与拼装区块构建。"
+  },
+  "web-prototype-taste-brutalist": {
+   "title": "瑞士工业印刷风网页原型",
+   "summary": "瑞士工业印刷风：新闻纸底、巨型黑色无衬线字、出血数字与细线网格。"
+  },
+  "web-prototype-taste-editorial": {
+   "title": "社论极简风网页原型",
+   "summary": "暖调单色画布、衬线标题配无衬线正文、1px 细线边框与低饱和标签。"
+  },
+  "web-prototype-taste-soft": {
+   "title": "柔和质感网页原型",
+   "summary": "苹果式柔和质感：银白画布、双层描边卡片、按钮中的按钮与弹性动效。"
+  },
+  "webgl-experience": {
+   "title": "WebGL 实时体验",
+   "summary": "全屏实时 WebGL / WebGL2 体验：动态着色器、3D 场景、生成艺术与粒子场。"
+  },
+  "weekly-update": {
+   "title": "每周数据站会",
+   "summary": "每周指标站会：本周数据、唯一异常与由此触发的决策。"
+  },
+  "wireframe-annotated": {
+   "title": "带标注线框图",
+   "summary": "带批注的低保真桌面落地页线框：浏览器边框内灰块布局与红色标注。"
+  },
+  "wireframe-greybox": {
+   "title": "灰盒线框图",
+   "summary": "简洁的灰盒低保真线框：灰块布局、图片占位与对角交叉线。"
+  },
+  "wireframe-mobile-flow": {
+   "title": "移动端流程线框",
+   "summary": "多屏移动端低保真流程线框：三到四部手机并排展示完整用户流程。"
+  },
+  "wireframe-sketch": {
+   "title": "手绘线框草图",
+   "summary": "手绘线框探索：方格纸底、马克笔笔触、多标签变体与便签批注。"
+  },
+  "worker-visualizer": {
+   "title": "Web Worker 可视化",
+   "summary": "实时数据 / 粒子 / 仿真可视化，重计算运行在 Web Worker 中不卡主线程。"
+  },
+  "x-research": {
+   "title": "X 舆情研究",
+   "summary": "X / Twitter 舆情调研：近期市场、公司、产品或社区讨论的公众情绪。"
+  }
+ },
+ "titleBySlug": {
+  "hatch-pet": "孵化宠物 · 像素精灵",
+  "html-ppt-taste-brutalist": "粗野主义 · CRT 终端风演示",
+  "html-ppt-taste-editorial": "社论极简风演示",
+  "hyperframes": "HyperFrames 视频合成",
+  "kami-landing": "Kami 落地页",
+  "motion-frames": "动态单帧设计",
+  "orbit-github": "Orbit · GitHub 简报",
+  "orbit-gmail": "Orbit · Gmail 简报",
+  "orbit-linear": "Orbit · Linear 简报",
+  "orbit-notion": "Orbit · Notion 简报",
+  "web-prototype-taste-brutalist": "瑞士工业印刷风网页原型",
+  "web-prototype-taste-soft": "柔和质感网页原型"
+ },
+ "shotcraftNames": {
+  "assemble-then-type-flyin": "组件飞入拼装 · 逐字打出",
+  "aurora-bloom-bg-flip": "极光绽放 · 底色翻转",
+  "autolayout-gap-dial": "自动布局间距拨盘",
+  "avatar-bracket-carousel": "对焦框头像轮播",
+  "basic-3d-scene": "3D 空间卡片演示",
+  "beat-step-list-theme-cycle": "节拍列表 · 主题轮换",
+  "before-after-slider-scrub": "前后对比拉杆显影",
+  "bezier-source-converge-merge": "贝塞尔曲线汇聚",
+  "blur-slide": "标题逐词模糊入场",
+  "bottom-push-stack-wipe": "底部上推换章",
+  "brace-expand": "花括号弹开标题",
+  "brand-frame-snap": "品牌色画框落屏",
+  "brand-ink-open": "墨线字标压印开场",
+  "card-flip-reveal": "卡片 3D 翻面揭示",
+  "card-flock-tumble": "卡片群翻飞成阶梯",
+  "card-stack": "卡片弹入叠摞",
+  "carousel-3d": "3D 环形卡片轮转",
+  "oscilloscope-stream": "示波器采样流",
+  "unit-dot-swarm-regroup": "点阵粒子迁徙拼数",
+  "axis-rescale-shock": "坐标轴重标联动震屏",
+  "chip-grid-single-select-blackout": "选项芯片单选瞬切",
+  "circle-match-iris": "圆形匹配光圈切换",
+  "cloner-depth-echo": "克隆纵队纵深残影",
+  "cast-ensemble": "协作光标群演",
+  "countdown-arc-scatter": "弧形表盘数字减速急停",
+  "crane-rise-reveal": "升降臂拉升揭示",
+  "crash-zoom-punch": "急推特写冲击",
+  "cursor-flyover": "光标引导飞越功能区",
+  "dataviz-landscape-open": "数据流线地景开场",
+  "deck-deal-flyin": "牌堆发牌式飞入",
+  "multiplane": "分层视差滑轨",
+  "doc-park-left-pill-deal": "文档左移 · 右侧胶囊发牌",
+  "document-typewriter-reveal": "文档打字机自写展开",
+  "draw-svg-trace": "SVG 描边生长圈注",
+  "contact-shadow-lift": "接触阴影抬升",
+  "flying-words": "关键词飞越相机",
+  "fracture": "碎片波纹聚合成海报",
+  "reticle-lock-on": "HUD 准星锁定",
+  "needle-sweep-selftest": "指针扫描过冲回摆",
+  "tape-scroll-fixed-pointer": "刻度带滚动急停",
+  "glass-pill-dictation-typing": "玻璃胶囊听写铺色",
+  "glitch-cycle": "故障风状态词轮播",
+  "glow-orb-ambient": "环境光斑漂浮",
+  "flyline-arc": "飞线弧光连线",
+  "orb-flyline-relay": "光斑飞线接力",
+  "gradient-transition": "渐变类型平滑过渡",
+  "gradient-word-sweep": "标语渐变扫光充能",
+  "grain-dissolve": "颗粒噪点溶解重组",
+  "graze-face-tour": "贴面低飞游走巡览",
+  "hashtag-to-pill-materialize": "话题标签实体化成胶囊",
+  "icon-field-colorize": "图标点阵品牌色波纹",
+  "attention-bounce": "图标弹跳求关注",
+  "integration-hub-map": "集成中枢翻页弹出图标",
+  "lead-word-zoom-assemble": "首词放大汇聚组装",
+  "letterspace-materialize": "大字距字标并行描画",
+  "spotlight-sweep": "双层聚光扫字",
+  "sheen-sweep": "斜向高光扫过墨卡",
+  "line-carry-transition": "线条牵引横移转场",
+  "list-reveal": "垂直菜单依次揭示",
+  "list-stack-press": "列表卡片飞入叠压",
+  "logo-shrink-wordmark-lockup": "霓虹大环收束成字标",
+  "magician-card-flourish": "魔术师星芒闪场",
+  "marker-underline-title": "马克笔下划线标题",
+  "mosaic-reframe": "马赛克网格连续变形",
+  "neon-frame-forerun": "霓虹框先描边 · 内容后显",
+  "neon-frame-orbit-drop": "霓虹框环绕 · 内容坠落",
+  "neon-triple-marquee": "三行霓虹跑马灯",
+  "orbit-ring-title-open": "八卡椭圆公转开场",
+  "outline-word-fill": "空心词收缩描边填充",
+  "outro-group-photo-launch": "全片元素聚集合影收尾",
+  "tilt-reveal": "透视平躺抬正揭示",
+  "overhead-tabletop-drop": "俯视桌面横滑落卡",
+  "barn-door-split": "对开门裂幕转场",
+  "page-waterfall-wall": "页面瀑布墙差速滚动",
+  "comic-panel-split": "漫画斜格三机位分镜",
+  "paper-title-card": "纸面逐词压印标题卡",
+  "picker-carousel-feature-cycle": "竖向选择器内容穿行",
+  "pill-chip-slot-cycle-handled": "胶囊词槽竖向轮换",
+  "pill-slot-cycle": "句尾胶囊老虎机轮换",
+  "product-card-progressive-assemble": "详情卡逐字段生成组装",
+  "quad-split-parallel-scenes": "四宫格并行微场景",
+  "radial-ripple-phone-chips": "同心波纹与手机模型",
+  "radial-wave": "圆点阵列径向波点亮",
+  "research-card-stack-scroll": "论文卡片飞入叠放滚动",
+  "jump-cut-punch-in": "三级跳切推近",
+  "row-embed": "内容行旋转嵌入",
+  "sakuga-timing-shift": "作画节奏一拍三转一拍一",
+  "scan-bracket-sweep": "取景括号扫描光带",
+  "scanline-annotate-focus": "扫描线掠过区块定焦",
+  "scanline-assemble-flyin": "蓝图扫描线逐槽组装",
+  "changelog-scroll-brake": "更新日志滚动刹车",
+  "brake-reticle-lock": "滚动减速准星锁定",
+  "segmented-thumb-hero": "分段控件滑块特写",
+  "kanada-perspective-snap": "透视翻转三分线收束",
+  "score-slam": "比分重砸落定",
+  "impact-burst-kit": "冲击波扫过邻卡",
+  "exploded-view": "3D 爆炸拆解与合体",
+  "drone-dive-landing": "无人机俯冲停靠特写",
+  "freeze-annotate": "定格圈注再解冻",
+  "spotlight-hero-card": "剧场聚光锁定主卡",
+  "glow-wake-sleep-panel": "醒睡扫光显影面板",
+  "slide-spotlight-pan": "贴边泛光横摇",
+  "corner-spotlight-reveal": "角落聚光匀速显影",
+  "steep-tilt-glide": "强透视侧立页滑行",
+  "stroke-segment-build": "断笔成字逐段点亮",
+  "glitch-displace": "噪声撕裂转场",
+  "terminal-3d": "3D 空间终端窗漫游",
+  "text-as-mask": "粗体文字作视频遮罩",
+  "text-column-converge": "双词对峙合拢轮换",
+  "theme-sweep-toggle": "主题斜边扫场切换",
+  "palette-theme-ripple": "面板弹落 · 主题涟漪",
+  "timeline-travel": "时间轴横移穿越版本",
+  "title-demote-to-label": "大标题降格为节标签",
+  "trailer-bumper": "预告片速剪钩子",
+  "type-and-filter": "打字搜索 · 网格收敛成卡",
+  "error-retype": "误删重打改口三幕",
+  "ui-strip-away-outro": "界面层层剥离收尾",
+  "icon-flip-bloom": "图标预备翻转压扁绽放",
+  "input-morph-assemble": "输入框形变拼成标志",
+  "value-stagger-gradient": "柱状图错峰渐显",
+  "vertical-word-roll-blur-cycle": "句尾竖滚词模糊轮换",
+  "voice-waveform-live": "录音胶囊实时声纹",
+  "white-flash-logo-simplify-cut": "白闪过曝 · 字标简化切换",
+  "blinds-slice": "百叶窗切片翻转擦除",
+  "word-relay-filmstrip": "文字接力胶片带",
+  "word-relay-geometry": "利益词几何图形接力"
+ }
+}

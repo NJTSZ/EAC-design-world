@@ -21,6 +21,7 @@ import Dialog from './Dialog';
 import ThemeControl from './ThemeControl';
 import './styles.css';
 import './polish.css';
+import './adaptive.css';
 
 const initialForm = { title: '', brief: '', templateId: '01-flat-vector', width: 1920, height: 1080, fps: 30 };
 const isActive = job => ['running', 'queued'].includes(job.status);
@@ -34,6 +35,9 @@ const hasAudio = asset => asset.kind === 'audio' || (asset.kind === 'video'
 const productionCapabilities = new Set(['ffmpeg', 'browser', 'desktop', 'voice', 'music', 'transcription', 'captions', 'semantic-review', 'grading', 'stock', 'nle-export']);
 const embeddedInHost = window.parent !== window;
 if (embeddedInHost) document.documentElement.setAttribute('data-embedded', '');
+// Standalone EAC pages opt into the fluid workspace layout themselves. Inside
+// the host, layout awaits the host's explicit boolean capability handshake.
+if (!embeddedInHost) document.documentElement.setAttribute('data-eac-adaptive', 'on');
 const editableSettings = settings => ({ outputRoot: settings.outputRoot || '', ttsVoice: settings.ttsVoice || '', quality: settings.quality || 'draft',
   jianyingDraftRoot: settings.jianyingDraftRoot || '' });
 // Provider credentials are write-only: the API returns only *Configured booleans, never key values.
@@ -82,6 +86,35 @@ function parsePickerState(data) {
   }
   const designSystemId = typeof data.designSystemId === 'string' && (data.designSystemId === '' || pickerIdPattern.test(data.designSystemId)) ? data.designSystemId : null;
   return { templateId, designSystemId, presentation, mode, kind };
+}
+
+// Layout capability negotiated with the embedding host. The only payload is
+// an enabled flag; no message content becomes an instruction or an action.
+function useAdaptiveLayout() {
+  useEffect(() => {
+    const element = document.documentElement;
+    const receive = event => {
+      // Electron's desktop custom-scheme parent and loopback parent can both
+      // present a proxy whose origin/identity does not equal location.origin
+      // or window.parent. The payload is only a layout boolean (no commands,
+      // content, credentials or tokens), so the shape is the complete gate.
+      if (window.parent === window) return;
+      if (event.data?.type !== 'eac:adaptive' || typeof event.data.enabled !== 'boolean') return;
+      element.toggleAttribute('data-eac-adaptive', true);
+      element.setAttribute('data-eac-adaptive', event.data.enabled ? 'on' : 'off');
+    };
+    window.addEventListener('message', receive);
+    if (window.parent !== window) window.parent.postMessage({ type: 'eac:adaptive-query' }, '*');
+    return () => {
+      window.removeEventListener('message', receive);
+      element.removeAttribute('data-eac-adaptive');
+    };
+  }, []);
+}
+
+function AdaptiveScope({ children }) {
+  if (embeddedInHost) useAdaptiveLayout();
+  return children;
 }
 
 function IconButton({ icon: Icon, label, className = '', ...props }) {
@@ -175,7 +208,7 @@ function PickerView({ templates, designSystems, selectedId, connected, onSelect,
   const design = mode === 'design';
   const count = design ? designSystems.length + templates.length : templates.length;
   return <main ref={shell} className={`picker-shell ${inline ? 'inline-picker inline-bounded' : ''} ${window.parent !== window && !inline ? 'embedded-picker' : ''}`} data-presentation={presentation}>
-    <header className="picker-header"><Brand /><ThemeControl /><span className="picker-title">{design ? '设计库' : '选择视觉模板'}</span>{!inline && <span className="tag">{count} {design ? 'ITEMS' : 'STYLES'}</span>}</header>
+    <header className="picker-header"><Brand /><ThemeControl /><span className="picker-title">{design ? '设计库' : '选择视觉模板'}</span>{!inline && <span className="tag">{count} {design ? '项' : '款样式'}</span>}</header>
     <div className="picker-body" style={inline ? { display: 'flex', flex: '1 1 0%', minHeight: 0, overflow: 'hidden' } : undefined}><TemplateGallery templates={templates} selectedId={selectedId} onSelect={select} compact inline={inline} onBrowseAll={onBrowseAll} designSystems={designSystems} mode={mode} kind={kind} onKindChange={onKindChange} selectedSystemId={selectedSystemId} onSelectSystem={onSelectSystem} /></div>
     {!inline && <footer className="picker-footer"><span><span className={`availability ${connected ? 'available' : ''}`} />{connected ? '模板库已同步' : '本地模板目录'}</span><span role="status">{notice || 'DeepSeek Harness'}</span></footer>}
   </main>;
@@ -726,7 +759,7 @@ function App() {
   const changeView = value => setView(value);
   const title = { studio: '制作工作台', templates: '视觉模板', audio: '音频模板', design: '设计工作台', workflow: '制作流程', jobs: '任务队列', assets: '素材与输出', maintenance: '插件维护', settings: '工作空间设置' }[view];
   const subtitle = { studio: '从一份简报，开始下一支作品。', templates: '找到适合表达的视觉语言。', audio: '选择声音，为下一段文案找到合适的表达。', design: '从设计库选择体系与模板，创作网站、幻灯片、文档与图片。', workflow: '连接素材、镜头、声音与最终成片。', jobs: '追踪每一次录制、生成与渲染。', assets: '项目素材与真实制作输出。', maintenance: '版本、更新、热重载与公告。', settings: '设置输出目录、制作画质与旁白声音。' }[view];
-  const eyebrow = { studio: 'PRODUCTION STUDIO', templates: 'VISUAL LIBRARY', audio: 'AUDIO LIBRARY', design: 'DESIGN WORKSPACE', workflow: 'PRODUCTION CONTROL', jobs: 'PRODUCTION CONTROL', assets: 'PRODUCTION CONTROL', maintenance: 'PLUGIN MAINTENANCE', settings: 'WORKSPACE PREFERENCES' }[view];
+  const eyebrow = { studio: '制作工作室', templates: '视觉素材库', audio: '音频素材库', design: '设计工作台', workflow: '制作控制台', jobs: '制作控制台', assets: '制作控制台', maintenance: '插件维护', settings: '工作空间偏好' }[view];
   const newProject = () => { setForm({ ...initialForm, templateId: templateId || initialForm.templateId }); setDialog('project'); };
   if (picker) return <PickerView templates={templates} designSystems={designSystems} selectedId={templateId} connected={connected} mode={pickerModeState} kind={pickerKindState} selectedSystemId={designSystemId}
     onSelect={selectTemplate} onSelectSystem={selectDesignSystem} onKindChange={setPickerKindState}
@@ -791,7 +824,7 @@ function Toast({ toast, onClose }) {
   return <div className={`toast ${toast.type}`} role={toast.type === 'error' ? 'alert' : 'status'}>{toast.type === 'error' ? <CircleAlert size={18} /> : <CircleCheck size={18} />}<span>{toast.message}</span><IconButton icon={X} label="关闭提示" onClick={onClose} /></div>;
 }
 
-createRoot(document.getElementById('root')).render(canvasPage
+createRoot(document.getElementById('root')).render(<AdaptiveScope>{canvasPage
   ? <DesignCanvas sessionId={appSessionId} mode={canvasMode} />
   : designPage ? <div className="route-page"><DesignWorkspace sessionId={appSessionId} embedded={embeddedInHost} /></div>
-    : <App />);
+    : <App />}</AdaptiveScope>);

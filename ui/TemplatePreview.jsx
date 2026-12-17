@@ -3,11 +3,22 @@ import { Check, CircleAlert, ExternalLink, Image, LoaderCircle, Pause, Play, Rot
 import Dialog from './Dialog';
 import { fileUrl } from './api';
 import { sourceLabel } from './templates';
+import Hls from './hls.light.mjs';
 import { previewUrl } from '../src/template-preview-bridge.mjs';
 import './template-preview.css';
 
 const positive = (value, fallback) => Number.isFinite(Number(value)) && Number(value) > 0 ? Number(value) : fallback;
 const dimensions = template => ({ width: positive(template.width, 1920), height: positive(template.height, 1080) });
+// Cloudflare Stream removed anonymous MP4 downloads for many hosted previews; the
+// HLS manifest for the same video id still plays everywhere. Derive it from the
+// recorded preview URL so stored catalog data stays untouched.
+const playablePreview = preview => {
+  if (typeof preview !== 'string' || !preview) return '';
+  return /customer-[a-z0-9]+\.cloudflarestream\.com\/[a-f0-9]+\/downloads\/default\.mp4/i.test(preview)
+    ? preview.replace(/\/downloads\/default\.mp4(?:\?.*)?$/i, '/manifest/video.m3u8')
+    : preview;
+};
+const isHlsUrl = url => /\.m3u8(?:[?#]|$)/i.test(url);
 const clock = value => {
   const seconds = Math.max(0, Math.floor(Number(value) || 0));
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
@@ -64,7 +75,7 @@ function SourcePreview({ template, onReady, onFailure, onDimensions }) {
     void (async () => {
       try {
         const mode = template.previewMode === 'interactive' ? 'interactive'
-          : template.previewMode === 'timeline' || /motion-promo|onetake|video-shotcraft/.test(template.source || '') ? 'timeline' : 'auto';
+          : template.previewMode === 'timeline' || /motion-promo|onetake|video-shotcraft|mg-styles-15/.test(template.source || '') ? 'timeline' : 'auto';
         const url = previewUrl(sourceUrl(template.entry), {
           channel, ...dimensions(template), duration: positive(template.duration, 12), mode,
         }, location.origin);
@@ -99,7 +110,10 @@ function VideoPreview({ template, onReady, onLoading, onFailure, onDimensions })
   const ref = useRef(null);
   useEffect(() => {
     const media = ref.current;
+    const source = fileUrl(playablePreview(template.preview));
     let timeout = setTimeout(onFailure, 15000);
+    let hls = null;
+    let started = false;
     const loaded = () => { clearTimeout(timeout); onReady(); };
     const waiting = () => {
       clearTimeout(timeout); onLoading();
@@ -109,14 +123,35 @@ function VideoPreview({ template, onReady, onLoading, onFailure, onDimensions })
     media.addEventListener('canplay', loaded);
     media.addEventListener('playing', loaded);
     media.addEventListener('waiting', waiting);
+    // Prefer native HLS (Edge/Chromium on Windows plays Cloudflare manifests natively);
+    // fall back to hls.js (MSE) only when the browser reports native HLS unsupported.
+    const attachHlsJs = () => {
+      try {
+        hls = new Hls({ enableWorker: true, lowLatencyMode: false });
+        hls.on(Hls.Events.ERROR, (_event, data) => { if (data?.fatal) { clearTimeout(timeout); onFailure(); } });
+        hls.attachMedia(media);
+        hls.on(Hls.Events.MEDIA_ATTACHED, () => { hls.loadSource(source); hls.on(Hls.Events.MANIFEST_PARSED, () => loaded()); });
+      } catch { onFailure(); }
+    };
+    const start = () => {
+      if (started) return; started = true;
+      const nativeHls = isHlsUrl(source) && (media.canPlayType('application/vnd.apple.mpegurl') || media.canPlayType('application/x-mpegURL'));
+      if (isHlsUrl(source) && !nativeHls) attachHlsJs();
+      else media.src = source;
+    };
+    // MediaSource (MSE) is required for hls.js; Edge on Windows supports it.
+    const mse = typeof window !== 'undefined' && (window.MediaSource || window.WebKitMediaSource);
+    if (isHlsUrl(source) && !mse) onFailure();
+    else start();
     return () => {
       clearTimeout(timeout);
       media.removeEventListener('loadeddata', loaded); media.removeEventListener('canplay', loaded);
       media.removeEventListener('playing', loaded); media.removeEventListener('waiting', waiting);
+      if (hls) { hls.destroy(); hls = null; }
       media.pause(); media.removeAttribute('src'); media.load();
     };
   }, []);
-  return <video ref={ref} controls playsInline preload="auto" poster={template.thumbnail || undefined} src={fileUrl(template.preview)}
+  return <video ref={ref} controls playsInline preload="auto" poster={posterUrl(template) || undefined}
     aria-label={`${template.name}视频预览`} onError={onFailure}
     onLoadedMetadata={event => {
       const media = event.currentTarget;
@@ -124,11 +159,13 @@ function VideoPreview({ template, onReady, onLoading, onFailure, onDimensions })
     }} />;
 }
 
+const posterUrl = template => template.thumbnail || template.previewSource?.poster || '';
+
 function PreviewPlayer({ template }) {
   const entry = sourceUrl(template.entry);
   const initialMode = template.preview ? 'video' : entry ? 'source' : 'image';
   const [mode, setMode] = useState(initialMode);
-  const [status, setStatus] = useState(initialMode === 'image' && !template.thumbnail ? 'error' : 'loading');
+  const [status, setStatus] = useState(initialMode === 'image' && !posterUrl(template) ? 'error' : 'loading');
   const [notice, setNotice] = useState('');
   const [imageFailed, setImageFailed] = useState(false);
   const [size, setSize] = useState(dimensions(template));
@@ -141,10 +178,13 @@ function PreviewPlayer({ template }) {
     setStatus('loading');
     if (mode === 'video' && entry) {
       setMode('source'); setNotice('视频暂不可用，正在载入源文件预览');
+    } else if (mode === 'video' && posterUrl(template)) {
+      // The hosted video may be gone; still show the real poster as reference instead of an error.
+      setMode('image'); setNotice('视频暂不可用，当前显示参考图');
+      setStatus('loading');
     } else {
       setMode('image'); setNotice(mode === 'source' ? '源文件预览暂不可用' : '视频暂不可用');
-      if (!template.thumbnail || imageFailed) setStatus('error');
-      else if (mode === 'image') setStatus('ready');
+      if (!posterUrl(template) || imageFailed) setStatus('error');
     }
   };
   useEffect(() => {
@@ -152,27 +192,31 @@ function PreviewPlayer({ template }) {
     const timeout = setTimeout(() => { setImageFailed(true); setStatus('error'); }, 15000);
     return () => clearTimeout(timeout);
   }, [mode, status]);
+  useEffect(() => {
+    if (mode === 'image' && !imageFailed && posterUrl(template)) setStatus('ready');
+  }, [mode, imageFailed, template]);
   const retry = () => { setImageFailed(false); setMode(initialMode); setStatus('loading'); setNotice(''); setAttempt(value => value + 1); };
   return <div className="tp-player" data-preview-mode={mode} data-preview-status={status} style={{ '--tp-ratio': `${size.width} / ${size.height}` }}>
     <div className={`tp-stage ${mode === 'source' ? 'tp-with-source' : ''}`} aria-busy={status === 'loading'}>
-      {mode === 'video' && <VideoPreview key={attempt} template={template} onReady={ready} onLoading={() => setStatus('loading')} onFailure={fail} onDimensions={setSize} />}
+      {mode === 'video' && <VideoPreview key={attempt} template={template} onReady={ready} onLoading={() => setStatus('loading')} onFailure={fail} onDimensions={setSize} onNotice={setNotice} />}
       {mode === 'source' && <SourcePreview key={attempt} template={template} onReady={ready} onFailure={fail} onDimensions={setSize} />}
-      {mode === 'image' && template.thumbnail && !imageFailed && <img key={attempt} src={template.thumbnail} alt={`${template.name}参考图`}
+      {mode === 'image' && posterUrl(template) && !imageFailed && <img key={attempt} src={posterUrl(template)} alt={`${template.name}参考图`}
         onLoad={event => { const image = event.currentTarget; setSize({ width: image.naturalWidth, height: image.naturalHeight }); ready(); }}
         onError={() => { setImageFailed(true); setStatus('error'); }} />}
       {status === 'loading' && <div className="tp-state" role="status"><LoaderCircle size={22} className="spin" /><span>正在载入预览</span></div>}
-      {(status === 'error' || (mode === 'image' && !template.thumbnail)) && <div className="tp-state tp-error" role="status"><Image size={27} /><span>暂无可用预览</span></div>}
+      {(status === 'error' || (mode === 'image' && !posterUrl(template))) && <div className="tp-state tp-error" role="status"><Image size={27} /><span>{template.requiresExternalGeneration || template.status === 'external-generation-required' ? '此模板为提示词 / 创作参考，需先用生成模型制作成片，暂无现成预览' : template.status === 'reference-only' ? '此模板为外部参考资源，暂无本地预览' : '暂无可用预览'}</span></div>}
     </div>
     {(notice || mode === 'image' || status === 'error') && <div className="tp-notice" role="status">
       {notice && <CircleAlert size={14} />}
-      <span>{notice}{status === 'ready' && mode === 'image' ? `${notice ? '，' : ''}当前显示参考图` : !notice && status === 'error' ? '预览暂不可用' : ''}</span>
+      <span>{notice}{status === 'ready' && mode === 'image' ? `${notice ? '' : '当前显示参考图'}` : !notice && status === 'error' ? '' : ''}</span>
       {(notice || status === 'error') && <button type="button" className="icon-button" aria-label="重试预览" title="重试预览" onClick={retry}><RotateCcw size={15} /></button>}
     </div>}
   </div>;
 }
 
 export default function TemplatePreview({ template }) {
-  return <PreviewPlayer key={`${template.id}|${template.preview || ''}|${typeof template.entry === 'string' ? template.entry : template.entry?.path || ''}`} template={template} />;
+  const normalized = { ...template, preview: template.preview ? playablePreview(String(template.preview)) : template.preview, thumbnail: posterUrl(template) || template.thumbnail };
+  return <PreviewPlayer key={`${template.id}|${template.preview || ''}|${typeof template.entry === 'string' ? template.entry : template.entry?.path || ''}`} template={normalized} />;
 }
 
 const textValue = value => typeof value === 'string' || typeof value === 'number' ? String(value)

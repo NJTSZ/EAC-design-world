@@ -6,6 +6,9 @@ window.__ModuleLoader__.load({
     const { Menu, Modal } = require('@deepseek-ai/dsh-client-ui-primitives');
     const h = React.createElement;
     const ORIGIN = 'http://127.0.0.1:4173';
+    // Bump the query parameter when embedded EAC layout assets change. Electron
+    // can otherwise reuse the previous iframe document across a page refresh.
+    const IFRAME_REVISION = 'layout-2';
     const NS = 'eacDesignWorld';
     const COMPOSER_ORIGIN = ORIGIN;
     const syncComposerMode = async (sessionId, selection) => {
@@ -33,7 +36,7 @@ window.__ModuleLoader__.load({
       title: 'EAC design world', templates: '选择模板', library: '视频模板',
       maintenance: '插件维护', workspace: '创作工作台',
       selected: '已选模板', selectionFailed: '选择未能同步，请重试或重新加载插件。',
-      addSelection: '重新加入', normal: '正常模式', edit: '剪辑模式', design: 'Design 模式',
+      addSelection: '重新加入', normal: '正常模式', edit: '剪辑模式', design: '设计模式',
       soon: '即将推出', mode: '创作模式', close: '关闭模板库',
       description: '选择喜欢的视觉风格，再描述你想制作的内容。',
       loading: '正在加载模板…', unavailable: '本地模板服务暂未连接。',
@@ -182,7 +185,7 @@ window.__ModuleLoader__.load({
       }, [attempt]);
       return h('div', { className: 'eac-picker-frame', style: inline ? { height, flex: 'none' } : undefined },
         h('iframe', { key: attempt, ref: frameRef, title: t('library'), tabIndex: 0,
-          src: `${ORIGIN}/?view=templates&mode=${mode}&kind=${initialKind}&layout=${inline ? 'inline' : 'dialog'}&selected=${encodeURIComponent(initialSelected || '')}&reload=${attempt}`, 
+          src: `${ORIGIN}/?view=templates&mode=${mode}&kind=${initialKind}&layout=${inline ? 'inline' : 'dialog'}&selected=${encodeURIComponent(initialSelected || '')}&reload=${attempt}&v=${IFRAME_REVISION}`, 
           'data-eac-frame': inline ? 'recommendations' : 'templates', onLoad: sync }),
         !ready ? h('div', { className: 'eac-picker-feedback', role: 'status' },
           timedOut ? t('unavailable') : t('loading'), timedOut ? h('button', { type: 'button', onClick: () => setAttempt(value => value + 1) }, t('retry')) : null) : null);
@@ -283,7 +286,7 @@ window.__ModuleLoader__.load({
           if (frame.current) frame.current.src = frame.current.src;
         } }), [tab.actions]);
         return h('iframe', { ref: frame, title: t('canvas'), 'data-eac-frame': 'canvas',
-          src: `${ORIGIN}/?view=canvas&sessionId=${encodeURIComponent(session)}&mode=${params.mode === 'edit' ? 'edit' : 'design'}`,
+          src: `${ORIGIN}/?view=canvas&sessionId=${encodeURIComponent(session)}&mode=${params.mode === 'edit' ? 'edit' : 'design'}&v=${IFRAME_REVISION}`,
           style: { display: 'block', width: '100%', height: '100%', border: 0, minHeight: 0 } });
       }
       ctx.effect(() => ctx.sidebarRightTabs.register({ id: 'eac-design-world/canvas', kind: 'eac-canvas',

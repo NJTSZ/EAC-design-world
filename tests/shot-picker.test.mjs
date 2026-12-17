@@ -28,7 +28,7 @@ test('real Shotcraft picker supports bounded video playback, filters, persistent
         if (response.status() >= 400 && /\/vendor\/video-shotcraft\/.*\.(mp4|jpg|png|html)/.test(response.url())) missing.push(response.url());
       });
       await page.goto(`${app.url}/?view=templates`);
-      const source = () => page.getByRole('group', { name: '模板来源' }).getByRole('button', { name: /SHOTCRAFT/ });
+      const source = () => page.getByRole('group', { name: '模板来源' }).getByRole('button', { name: /镜头工坊/ });
       await source().click();
       await page.locator('.library-picker[data-source="video-shotcraft"]').waitFor();
       assert.equal(await page.locator('.library-card').count(), Math.min(24, shots.length));

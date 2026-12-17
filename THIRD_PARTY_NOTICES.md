@@ -170,3 +170,10 @@ Attribution is preserved per item in `catalog.json` (`provenance`, `attribution`
 `licenseSource`, `sourceUrl`); the notices above are the directory-level summary
 required by the upstream licenses.
 
+
+## hls.js (bundled preview fallback)
+
+- Source: https://github.com/video-dev/hls.js
+- Version: 1.7.5 (dist/hls.light.mjs, copied unmodified to `ui/hls.light.mjs`)
+- License: Apache-2.0 — see https://github.com/video-dev/hls.js/blob/v1.7.5/LICENSE
+- Used only as a Media Source Extensions playback fallback for Cloudflare Stream HLS previews in browsers without native HLS.

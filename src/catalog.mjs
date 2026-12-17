@@ -5,6 +5,39 @@ import { ROOT } from './paths.mjs';
 import { motionTemplates } from './motion-libraries.mjs';
 import { getShotcraftTemplate, shotcraftTemplates } from './shotcraft-library.mjs';
 
+// Chinese copy for the vendored OpenDesign library (upstream zh-CN content).
+// Loaded lazily so a missing file degrades to the original catalog text.
+let zhCache;
+function openDesignZh() {
+  if (zhCache !== undefined) return zhCache;
+  try { zhCache = JSON.parse(readFileSync(new URL('./open-design-zh.json', import.meta.url), 'utf8')); }
+  catch { zhCache = null; }
+  return zhCache;
+}
+const hasHan = value => /[\u4e00-\u9fff]/.test(String(value || ''));
+// Localize one vendored OpenDesign design-system record for the library view.
+export function localizeDesignSystem(system) {
+  const zh = openDesignZh();
+  if (!zh || system.source !== 'open-design') return system;
+  const slug = system.slug || system.sourceSlug || String(system.id || '').replace(/^od-ds-/, '');
+  const summary = zh.designSystemSummaries?.[slug] || zh.designSystemMissing?.[slug];
+  const category = system.category && !hasHan(system.category)
+    ? zh.designSystemCategories?.[system.category] || system.category
+    : system.category;
+  return {
+    ...system,
+    ...(category ? { category } : {}),
+    ...(summary && !hasHan(system.description) ? { description: summary } : {}),
+  };
+}
+function zhTemplateCopy(item) {
+  const zh = openDesignZh();
+  if (!zh) return null;
+  const slug = item.slug || item.sourceSlug || '';
+  const normalized = { ...(zh.promptCopy?.[slug] || zh.promptMissing?.[slug] || {}), ...(zh.designTemplateCopy?.[slug] || {}) };
+  return Object.keys(normalized).length ? normalized : null;
+}
+
 const styles = [
   ['05-cel-boil', '逐帧手绘', '手绘', '线条沸腾、逐帧形变与手绘节奏'],
   ['03-isometric', '等距城市', '空间', '等距 2.5D 城市生长与空间叙事'],
@@ -113,7 +146,31 @@ function motionSourceRequirements(entry) {
 export function libraryCatalogEntry(item) {
   const entry = typeof item.entry === 'string' ? item.entry : item.entry?.path || null;
   const prompt = typeof item.prompt === 'string' ? item.prompt : item.prompt?.path || item.promptPath || null;
-  const preview = typeof item.preview === 'string' ? item.preview : item.preview?.video || null;
+  const rawPreview = typeof item.preview === 'string' ? item.preview : item.preview?.video || null;
+  // Hosted Cloudflare Stream previews often lost their anonymous MP4 download;
+  // the manifest for the same video id still plays. Serve that URL to clients.
+  const preview = typeof rawPreview === 'string'
+    ? rawPreview.replace(/\/downloads\/default\.mp4(?:\?.*)?$/i, '/manifest/video.m3u8')
+    : rawPreview;
+  // Real poster recorded with the catalog's preview; used as cover and as the
+  // fallback when a remote video is unavailable.
+  const poster = item.thumbnail || (typeof item.preview === 'object' ? item.preview?.poster || null : null);
+  const copy = zhTemplateCopy(item);
+  const vendorZh = (() => {
+    if (item.source !== 'open-design' || !item.path) return null;
+    try {
+      const file = resolve(ROOT, item.path, 'open-design.json');
+      return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+    } catch { return null; }
+  })();
+  const category = item.category && !hasHan(item.category)
+    ? openDesignZh()?.promptCategories?.[item.category] || item.category
+    : item.category;
+  const description = hasHan(item.description) ? item.description
+    : copy?.summary || vendorZh?.description_i18n?.['zh-CN'] || item.description || null;
+  const title = item.titleI18n?.['zh-CN'] || (copy?.title && !hasHan(item.title) ? copy.title : null)
+    || openDesignZh()?.titleBySlug?.[item.slug || item.sourceSlug || '']
+    || vendorZh?.title_i18n?.['zh-CN'] || null;
   const requirements = item.kind === 'motion' ? motionSourceRequirements(entry) : [];
   const status = requirements.length ? 'requires-dependencies' : item.status || item.runtime || null;
   const renderable = requirements.length === 0 && Boolean(entry) && !['prompt', 'example'].includes(item.kind)
@@ -124,9 +181,13 @@ export function libraryCatalogEntry(item) {
   return {
     ...item,
     source: item.source || 'open-design',
-    name: item.titleI18n?.['zh-CN'] || item.name || item.title || item.id,
+    name: title || item.name || item.title || item.id,
+    ...(category ? { category } : {}),
+    ...(description ? { description } : {}),
+    ...(title ? { titleI18n: { ...(item.titleI18n || {}), 'zh-CN': title } } : {}),
     status, requirements, entry, prompt, preview,
     previewSource: typeof item.preview === 'object' ? item.preview : null,
+    thumbnail: poster,
     width: item.width || 1920, height: item.height || 1080,
     duration: item.duration || 10,
     renderable,

@@ -33,6 +33,21 @@ export function previewUrl(entry, { channel, width, height, duration, mode = 'au
 // Runs inside an opaque-origin document. Only its parent can drive the clock.
 function previewBridge(config) {
   window.__odMotionRender = true;
+  // Some vendored MG demos draw images into a canvas and then read pixels back
+  // (getImageData / WebGL texImage2D). Inside the opaque-origin preview sandbox those
+  // images must be requested in CORS mode or the canvas is tainted. Default image
+  // elements to anonymous CORS before their src is assigned.
+  try {
+    const imageSrc = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
+    if (imageSrc?.set) Object.defineProperty(HTMLImageElement.prototype, 'src', {
+      configurable: true, enumerable: imageSrc.enumerable,
+      get() { return imageSrc.get.call(this); },
+      set(value) {
+        try { if (!this.crossOrigin) this.crossOrigin = 'anonymous'; } catch { /* ignore */ }
+        imageSrc.set.call(this, value);
+      },
+    });
+  } catch { /* HTMLImageElement unavailable: nothing to patch */ }
   let duration = config.duration, time = 0, playing = false, render, frame, poll, last, reported = 0, disposed = false, revision = 0;
   let renderQueue = Promise.resolve(), commandQueue = Promise.resolve();
   const send = (type, data = {}) => parent.postMessage({ channel: config.channel, type, ...data }, config.origin);
